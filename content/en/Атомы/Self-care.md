@@ -1,6 +1,6 @@
 ---
-title: Self-care
+title: "Self-Care"
 created: 2026-04-19T15:36:36+07:00
 ---
 
-Self-care is a [[Presupposition|presupposition]] according to which the subject directs their actions and choices toward their own good through gentleness, [[Kindness Toward Oneself|kindness]], and [[Love|love]] toward themselves.
+Self-care is a [[Presupposition|presupposition]] through which one directs one's actions and choices toward one's own good by treating oneself gently and with [[Kindness Toward Oneself|kindness]] and [[Love|love]].

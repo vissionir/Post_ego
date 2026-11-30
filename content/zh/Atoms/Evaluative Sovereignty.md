@@ -4,4 +4,4 @@ created: 2026-04-14T14:30:35+07:00
 lang: zh-CN
 ---
 
-评价主权是一种处境：价值标准来自主体，而非由[[zh/Atoms/External Instance|外部权威]]决定；它以[[zh/Atoms/Unconditional Worth|无条件价值]]的存在为可能条件。
+评价主权是一种[[zh/Atoms/Presupposition|预设]]：主体体验到自己是评价的[[zh/Atoms/Source|源头]]，自行确定评价标准，而不让标准取决于[[zh/Atoms/External Instance|外部权威]]。

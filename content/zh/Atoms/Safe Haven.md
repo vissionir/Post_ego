@@ -6,4 +6,4 @@ publicationOrder: 0
 lang: zh-CN
 ---
 
-安全港湾是一种[[zh/Atoms/Presupposition|预设]]，即在困难中可以获得安慰、保护和支持，从而能够恢复[[zh/Atoms/Basic safety|基本安全感]]。
+安全港湾是一种[[zh/Atoms/Presupposition|预设]]：遇到困难时，可以得到[[zh/Atoms/Care|照顾]]、[[zh/Atoms/Protection|保护]]和支持，从而恢复[[zh/Atoms/Basic safety|安全感]]。

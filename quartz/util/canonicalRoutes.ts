@@ -88,6 +88,7 @@ for (const [ru, en] of Object.entries(atoms)) {
 // Confirmed old names retained in the corresponding source frontmatter.
 for (const [oldName, current] of [
   ["Trust-in-Oneself", "self-trust"],
+  ["Безопасность-среды", "safety-of-the-environment"],
   ["Итеративное-разотождествление", "iterative-deidentification"],
   ["Собственничество", "possession"],
   ["Possessiveness", "possession"],

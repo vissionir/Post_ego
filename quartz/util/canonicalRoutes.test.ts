@@ -5,6 +5,24 @@ import { FilePath, FullSlug, slugifyFilePath, transformLink } from "./path"
 import atoms from "./atom-routes.json"
 import { siteLanguages } from "./siteLanguages"
 
+test("renamed meanings keep their published routes apart from the new atoms", () => {
+  const pairs = [
+    ["Правильное-Я", "ideal-self", "Идеальное-Я", "desired-ideal-self"],
+    ["Имманентность-ресурсов", "noncontingency", "Неконтингентность", "noncontingent-self-regard"],
+    ["Самозабота", "self-care", "Забота-о-себе", "care-for-oneself"],
+    ["Трансляция-миссии", "existential-transmission", "Экзистенциальная-трансляция", "existential-expression"],
+    ["Благоприятность-среды", "safety-of-the-environment", "Безопасная-среда", "safe-environment"],
+  ]
+  for (const lang of languages) {
+    const prefix = siteLanguages[lang].atomPrefix
+    for (const [oldMeaning, oldRoute, newMeaning, newRoute] of pairs) {
+      assert.equal(canonicalRoute(prefix + oldMeaning), `${lang}/atoms/${oldRoute}`)
+      assert.equal(canonicalRoute(prefix + newMeaning), `${lang}/atoms/${newRoute}`)
+    }
+    assert.equal(canonicalRoute(prefix + "Безопасность-среды"), `${lang}/atoms/safety-of-the-environment`)
+  }
+})
+
 test("nondualism and nonduality retain distinct identities after the name split", () => {
   for (const language of languages) {
     const prefix = siteLanguages[language].atomPrefix

@@ -1,6 +1,6 @@
 ---
-title: Inner prohibition
+title: "Inner Prohibition"
 created: 2026-04-24T18:02:49+07:00
 ---
 
-Inner prohibition is a consequence of [[Identification|identification]] with a fixed image of “I,” in which desires incompatible with it are repressed into the [[Shadow|shadow]] and experienced as “not mine” or “not for me”.
+An inner prohibition is a form of the [[Power of the mind|mind's power]] in which certain experiences, desires, or actions of one's own feel unacceptable.

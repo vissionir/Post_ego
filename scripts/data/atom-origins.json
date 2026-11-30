@@ -614,9 +614,9 @@
       "renames": []
     },
     {
-      "title": "Безопасность среды",
+      "title": "Благоприятность среды",
       "paths": [
-        "content/Атомы/Безопасность среды.md",
+        "content/Атомы/Благоприятность среды.md",
         "content/en/Атомы/Safety of the Environment.md",
         "content/th/Atoms/Safety of the Environment.md",
         "content/zh/Atoms/Safety of the Environment.md"
@@ -2643,9 +2643,9 @@
       "renames": []
     },
     {
-      "title": "Забота о себе",
+      "title": "Самозабота",
       "paths": [
-        "content/Атомы/Забота о себе.md",
+        "content/Атомы/Самозабота.md",
         "content/en/Атомы/Self-care.md",
         "content/th/Atoms/Self-care.md",
         "content/zh/Atoms/Self-care.md"
@@ -2871,9 +2871,9 @@
       "renames": []
     },
     {
-      "title": "Идеальное Я",
+      "title": "Правильное Я",
       "paths": [
-        "content/Атомы/Идеальное Я.md",
+        "content/Атомы/Правильное Я.md",
         "content/en/Атомы/Ideal Self.md",
         "content/th/Atoms/Ideal Self.md",
         "content/zh/Atoms/Ideal Self.md"
@@ -5018,9 +5018,9 @@
       "renames": []
     },
     {
-      "title": "Неконтингентность",
+      "title": "Имманентность ресурсов",
       "paths": [
-        "content/Атомы/Неконтингентность.md",
+        "content/Атомы/Имманентность ресурсов.md",
         "content/en/Атомы/Noncontingency.md",
         "content/th/Atoms/Noncontingency.md",
         "content/zh/Atoms/Noncontingency.md"
@@ -10425,9 +10425,9 @@
       "renames": []
     },
     {
-      "title": "Экзистенциальная трансляция",
+      "title": "Трансляция миссии",
       "paths": [
-        "content/Атомы/Экзистенциальная трансляция.md",
+        "content/Атомы/Трансляция миссии.md",
         "content/en/Атомы/Existential transmission.md",
         "content/th/Atoms/Existential transmission.md",
         "content/zh/Atoms/Existential transmission.md"

@@ -3,4 +3,4 @@ title: Wholeness
 created: 2026-04-27T17:57:29+07:00
 ---
 
-Wholeness is a state in which parts of [[Selfhood|selfhood]] are not excluded through [[Repression|repression]] but are [[Integration|recognized]] as "one's own"; as a result, [[Duality|duality]] disappears and [[Ego|ego]] is deprived of its [[Psychic Splitting|foundation]].
+Wholeness is a configuration of [[Selfhood|selfhood]] in which its parts are not excluded through [[Repression|repression]] but [[Integration|acknowledged]] as one's own. As a result, [[Duality|duality]] falls away, the [[Ego|ego]] loses its [[Psychic Splitting|foundation]], and a [[True Self|spontaneous experience of oneself]] arises that allows one to [[Authenticity|be oneself]].
