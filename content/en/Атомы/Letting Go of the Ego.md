@@ -5,4 +5,4 @@ published: 2026-10-17T10:46:18+07:00
 publicationOrder: 0
 ---
 
-Letting go of the ego is the [[Letting Go|cessation of holding]] the [[Ego|ego]] as “I,” resulting in [[Disidentification|disidentification]].
+Letting go of the ego means [[Letting Go|ceasing]] to [[Clinging to the I|cling to the “I”]], resulting in [[Disidentification|disidentification]].

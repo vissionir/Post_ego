@@ -1724,9 +1724,9 @@
       "publicationOrder": 22
     },
     {
-      "title": "Безусловная забота",
+      "title": "Автономия заботы",
       "paths": [
-        "content/Атомы/Безусловная забота.md",
+        "content/Атомы/Автономия заботы.md",
         "content/en/Атомы/Unconditional Care.md",
         "content/th/Atoms/Unconditional Care.md",
         "content/zh/Atoms/Unconditional Care.md"
@@ -2076,9 +2076,9 @@
       "publicationOrder": 54
     },
     {
-      "title": "Обусловленность заботы",
+      "title": "Обусловленность оказания заботы",
       "paths": [
-        "content/Атомы/Обусловленность заботы.md",
+        "content/Атомы/Обусловленность оказания заботы.md",
         "content/en/Атомы/Conditionality of Care.md",
         "content/th/Atoms/Conditionality of Care.md",
         "content/zh/Atoms/Conditionality of Care.md"
@@ -3075,6 +3075,1392 @@
       ],
       "published": "2026-11-30T19:54:13+07:00",
       "publicationOrder": 145
+    },
+    {
+      "title": "Внешний локус вины",
+      "paths": [
+        "content/Атомы/Внешний локус вины.md",
+        "content/en/Атомы/External Locus of Guilt.md",
+        "content/th/Atoms/External Locus of Guilt.md",
+        "content/zh/Atoms/External Locus of Guilt.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 0
+    },
+    {
+      "title": "Декульпация",
+      "paths": [
+        "content/Атомы/Декульпация.md",
+        "content/en/Атомы/Deculpation.md",
+        "content/th/Atoms/Deculpation.md",
+        "content/zh/Atoms/Deculpation.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 1
+    },
+    {
+      "title": "Отпускание пустоты",
+      "paths": [
+        "content/Атомы/Отпускание пустоты.md",
+        "content/en/Атомы/Letting Go of Emptiness.md",
+        "content/th/Atoms/Letting Go of Emptiness.md",
+        "content/zh/Atoms/Letting Go of Emptiness.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 2
+    },
+    {
+      "title": "Суета",
+      "paths": [
+        "content/Атомы/Суета.md",
+        "content/en/Атомы/Busyness.md",
+        "content/th/Atoms/Busyness.md",
+        "content/zh/Atoms/Busyness.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 3
+    },
+    {
+      "title": "Суверенность ответственности",
+      "paths": [
+        "content/Атомы/Суверенность ответственности.md",
+        "content/en/Атомы/Sovereignty in Taking Responsibility.md",
+        "content/th/Atoms/Sovereignty in Taking Responsibility.md",
+        "content/zh/Atoms/Sovereignty in Taking Responsibility.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 4
+    },
+    {
+      "title": "Принцип личной ответственности",
+      "paths": [
+        "content/Атомы/Принцип личной ответственности.md",
+        "content/en/Атомы/Principle of Personal Responsibility.md",
+        "content/th/Atoms/Principle of Personal Responsibility.md",
+        "content/zh/Atoms/Principle of Personal Responsibility.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 5
+    },
+    {
+      "title": "Безответственность",
+      "paths": [
+        "content/Атомы/Безответственность.md",
+        "content/en/Атомы/Irresponsibility.md",
+        "content/th/Atoms/Irresponsibility.md",
+        "content/zh/Atoms/Irresponsibility.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 6
+    },
+    {
+      "title": "Социальная игра",
+      "paths": [
+        "content/Атомы/Социальная игра.md",
+        "content/en/Атомы/Social Game.md",
+        "content/th/Atoms/Social Game.md",
+        "content/zh/Atoms/Social Game.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 7
+    },
+    {
+      "title": "Безусловность благ",
+      "paths": [
+        "content/Атомы/Безусловность благ.md",
+        "content/en/Атомы/Unconditionality of Benefits.md",
+        "content/th/Atoms/Unconditionality of Benefits.md",
+        "content/zh/Atoms/Unconditionality of Benefits.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 8
+    },
+    {
+      "title": "Поддержание страдания",
+      "paths": [
+        "content/Атомы/Поддержание страдания.md",
+        "content/en/Атомы/Perpetuation of Suffering.md",
+        "content/th/Atoms/Perpetuation of Suffering.md",
+        "content/zh/Atoms/Perpetuation of Suffering.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 9
+    },
+    {
+      "title": "Обесценивание прошлого Я",
+      "paths": [
+        "content/Атомы/Обесценивание прошлого Я.md",
+        "content/en/Атомы/Devaluation of the Past Self.md",
+        "content/th/Atoms/Devaluation of the Past Self.md",
+        "content/zh/Atoms/Devaluation of the Past Self.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 10
+    },
+    {
+      "title": "Ретроспективная ответственность",
+      "paths": [
+        "content/Атомы/Ретроспективная ответственность.md",
+        "content/en/Атомы/Retrospective Responsibility.md",
+        "content/th/Atoms/Retrospective Responsibility.md",
+        "content/zh/Atoms/Retrospective Responsibility.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 11
+    },
+    {
+      "title": "Ретроспективная неправильность",
+      "paths": [
+        "content/Атомы/Ретроспективная неправильность.md",
+        "content/en/Атомы/Retrospective Wrongness.md",
+        "content/th/Atoms/Retrospective Wrongness.md",
+        "content/zh/Atoms/Retrospective Wrongness.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 12
+    },
+    {
+      "title": "Имплицитное знание",
+      "paths": [
+        "content/Атомы/Имплицитное знание.md",
+        "content/en/Атомы/Implicit Knowledge.md",
+        "content/th/Atoms/Implicit Knowledge.md",
+        "content/zh/Atoms/Implicit Knowledge.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 13
+    },
+    {
+      "title": "Мудрость бессознательного",
+      "paths": [
+        "content/Атомы/Мудрость бессознательного.md",
+        "content/en/Атомы/Wisdom of the Unconscious.md",
+        "content/th/Atoms/Wisdom of the Unconscious.md",
+        "content/zh/Atoms/Wisdom of the Unconscious.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 14
+    },
+    {
+      "title": "Пиетет к бессознательному",
+      "paths": [
+        "content/Атомы/Пиетет к бессознательному.md",
+        "content/en/Атомы/Reverence for the Unconscious.md",
+        "content/th/Atoms/Reverence for the Unconscious.md",
+        "content/zh/Atoms/Reverence for the Unconscious.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 15
+    },
+    {
+      "title": "Гармония с бессознательным",
+      "paths": [
+        "content/Атомы/Гармония с бессознательным.md",
+        "content/en/Атомы/Harmony with the Unconscious.md",
+        "content/th/Atoms/Harmony with the Unconscious.md",
+        "content/zh/Atoms/Harmony with the Unconscious.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 16
+    },
+    {
+      "title": "Принятие людей",
+      "paths": [
+        "content/Атомы/Принятие людей.md",
+        "content/en/Атомы/Acceptance of People.md",
+        "content/th/Atoms/Acceptance of People.md",
+        "content/zh/Atoms/Acceptance of People.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 17
+    },
+    {
+      "title": "Принятие неправильности",
+      "paths": [
+        "content/Атомы/Принятие неправильности.md",
+        "content/en/Атомы/Acceptance of Being Wrong.md",
+        "content/th/Atoms/Acceptance of Being Wrong.md",
+        "content/zh/Atoms/Acceptance of Being Wrong.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 18
+    },
+    {
+      "title": "Деполяризация правильного и неправильного Я",
+      "paths": [
+        "content/Атомы/Деполяризация правильного и неправильного Я.md",
+        "content/en/Атомы/Depolarization of the Right and Wrong Selves.md",
+        "content/th/Atoms/Depolarization of the Right and Wrong Selves.md",
+        "content/zh/Atoms/Depolarization of the Right and Wrong Selves.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 19
+    },
+    {
+      "title": "Дереификация личной истории",
+      "paths": [
+        "content/Атомы/Дереификация личной истории.md",
+        "content/en/Атомы/Dereification of Personal History.md",
+        "content/th/Atoms/Dereification of Personal History.md",
+        "content/zh/Atoms/Dereification of Personal History.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 20
+    },
+    {
+      "title": "Реконфигурация личной истории",
+      "paths": [
+        "content/Атомы/Реконфигурация личной истории.md",
+        "content/en/Атомы/Reconfiguration of Personal History.md",
+        "content/th/Atoms/Reconfiguration of Personal History.md",
+        "content/zh/Atoms/Reconfiguration of Personal History.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 21
+    },
+    {
+      "title": "Ретроспективное присутствие",
+      "paths": [
+        "content/Атомы/Ретроспективное присутствие.md",
+        "content/en/Атомы/Retrospective Presence.md",
+        "content/th/Atoms/Retrospective Presence.md",
+        "content/zh/Atoms/Retrospective Presence.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 22
+    },
+    {
+      "title": "Отпускание присутствия",
+      "paths": [
+        "content/Атомы/Отпускание присутствия.md",
+        "content/en/Атомы/Letting Go of Presence.md",
+        "content/th/Atoms/Letting Go of Presence.md",
+        "content/zh/Atoms/Letting Go of Presence.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 23
+    },
+    {
+      "title": "Самосогласованность",
+      "paths": [
+        "content/Атомы/Самосогласованность.md",
+        "content/en/Атомы/Self-Consistency.md",
+        "content/th/Atoms/Self-Consistency.md",
+        "content/zh/Atoms/Self-Consistency.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 24
+    },
+    {
+      "title": "Соответствие личной истории",
+      "paths": [
+        "content/Атомы/Соответствие личной истории.md",
+        "content/en/Атомы/Conformity to Personal History.md",
+        "content/th/Atoms/Conformity to Personal History.md",
+        "content/zh/Atoms/Conformity to Personal History.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 25
+    },
+    {
+      "title": "Самообоснование",
+      "paths": [
+        "content/Атомы/Самообоснование.md",
+        "content/en/Атомы/Self-Justification.md",
+        "content/th/Atoms/Self-Justification.md",
+        "content/zh/Atoms/Self-Justification.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 26
+    },
+    {
+      "title": "Свобода от самообоснования",
+      "paths": [
+        "content/Атомы/Свобода от самообоснования.md",
+        "content/en/Атомы/Freedom from Self-Justification.md",
+        "content/th/Atoms/Freedom from Self-Justification.md",
+        "content/zh/Atoms/Freedom from Self-Justification.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 27
+    },
+    {
+      "title": "Биографическое самообоснование",
+      "paths": [
+        "content/Атомы/Биографическое самообоснование.md",
+        "content/en/Атомы/Biographical Self-Justification.md",
+        "content/th/Atoms/Biographical Self-Justification.md",
+        "content/zh/Atoms/Biographical Self-Justification.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 28
+    },
+    {
+      "title": "Свобода от личной истории",
+      "paths": [
+        "content/Атомы/Свобода от личной истории.md",
+        "content/en/Атомы/Freedom from Personal History.md",
+        "content/th/Atoms/Freedom from Personal History.md",
+        "content/zh/Atoms/Freedom from Personal History.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 29
+    },
+    {
+      "title": "Автобиографичность",
+      "paths": [
+        "content/Атомы/Автобиографичность.md",
+        "content/en/Атомы/Autobiographical Thinking.md",
+        "content/th/Atoms/Autobiographical Thinking.md",
+        "content/zh/Atoms/Autobiographical Thinking.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 30
+    },
+    {
+      "title": "Отпускание прошлого",
+      "paths": [
+        "content/Атомы/Отпускание прошлого.md",
+        "content/en/Атомы/Letting Go of the Past.md",
+        "content/th/Atoms/Letting Go of the Past.md",
+        "content/zh/Atoms/Letting Go of the Past.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 31
+    },
+    {
+      "title": "Деполяризация прошлого и актуального Я",
+      "paths": [
+        "content/Атомы/Деполяризация прошлого и актуального Я.md",
+        "content/en/Атомы/Depolarization of the Past and Actual Selves.md",
+        "content/th/Atoms/Depolarization of the Past and Actual Selves.md",
+        "content/zh/Atoms/Depolarization of the Past and Actual Selves.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 32
+    },
+    {
+      "title": "Детемпорализация самооценки",
+      "paths": [
+        "content/Атомы/Детемпорализация самооценки.md",
+        "content/en/Атомы/Detemporalization of Self-Evaluation.md",
+        "content/th/Atoms/Detemporalization of Self-Evaluation.md",
+        "content/zh/Atoms/Detemporalization of Self-Evaluation.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 33
+    },
+    {
+      "title": "Отпускание прошлого Я",
+      "paths": [
+        "content/Атомы/Отпускание прошлого Я.md",
+        "content/en/Атомы/Letting Go of the Past Self.md",
+        "content/th/Atoms/Letting Go of the Past Self.md",
+        "content/zh/Atoms/Letting Go of the Past Self.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 34
+    },
+    {
+      "title": "Прошлое Я",
+      "paths": [
+        "content/Атомы/Прошлое Я.md",
+        "content/en/Атомы/Past Self.md",
+        "content/th/Atoms/Past Self.md",
+        "content/zh/Atoms/Past Self.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 35
+    },
+    {
+      "title": "Отпускание актуального Я",
+      "paths": [
+        "content/Атомы/Отпускание актуального Я.md",
+        "content/en/Атомы/Letting Go of the Actual Self.md",
+        "content/th/Atoms/Letting Go of the Actual Self.md",
+        "content/zh/Atoms/Letting Go of the Actual Self.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 36
+    },
+    {
+      "title": "Отпускание идеального Я",
+      "paths": [
+        "content/Атомы/Отпускание идеального Я.md",
+        "content/en/Атомы/Letting Go of the Ideal Self.md",
+        "content/th/Atoms/Letting Go of the Ideal Self.md",
+        "content/zh/Atoms/Letting Go of the Ideal Self.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 37
+    },
+    {
+      "title": "Отпускание должного Я",
+      "paths": [
+        "content/Атомы/Отпускание должного Я.md",
+        "content/en/Атомы/Letting Go of the Ought Self.md",
+        "content/th/Atoms/Letting Go of the Ought Self.md",
+        "content/zh/Atoms/Letting Go of the Ought Self.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 38
+    },
+    {
+      "title": "Отпускание правильного Я",
+      "paths": [
+        "content/Атомы/Отпускание правильного Я.md",
+        "content/en/Атомы/Letting Go of the Right Self.md",
+        "content/th/Atoms/Letting Go of the Right Self.md",
+        "content/zh/Atoms/Letting Go of the Right Self.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 39
+    },
+    {
+      "title": "Проектируемое Я",
+      "paths": [
+        "content/Атомы/Проектируемое Я.md",
+        "content/en/Атомы/Envisioned Self.md",
+        "content/th/Atoms/Envisioned Self.md",
+        "content/zh/Atoms/Envisioned Self.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 40
+    },
+    {
+      "title": "Отпускание проектируемого Я",
+      "paths": [
+        "content/Атомы/Отпускание проектируемого Я.md",
+        "content/en/Атомы/Letting Go of the Envisioned Self.md",
+        "content/th/Atoms/Letting Go of the Envisioned Self.md",
+        "content/zh/Atoms/Letting Go of the Envisioned Self.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 41
+    },
+    {
+      "title": "Свобода от становления",
+      "paths": [
+        "content/Атомы/Свобода от становления.md",
+        "content/en/Атомы/Freedom from Becoming.md",
+        "content/th/Atoms/Freedom from Becoming.md",
+        "content/zh/Atoms/Freedom from Becoming.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 42
+    },
+    {
+      "title": "Дереификация личности",
+      "paths": [
+        "content/Атомы/Дереификация личности.md",
+        "content/en/Атомы/Dereification of Personality.md",
+        "content/th/Atoms/Dereification of Personality.md",
+        "content/zh/Atoms/Dereification of Personality.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 43
+    },
+    {
+      "title": "Дереификация импринтов",
+      "paths": [
+        "content/Атомы/Дереификация импринтов.md",
+        "content/en/Атомы/Dereification of Imprints.md",
+        "content/th/Atoms/Dereification of Imprints.md",
+        "content/zh/Atoms/Dereification of Imprints.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 44
+    },
+    {
+      "title": "Конечность импринтов",
+      "paths": [
+        "content/Атомы/Конечность импринтов.md",
+        "content/en/Атомы/Finiteness of Imprints.md",
+        "content/th/Atoms/Finiteness of Imprints.md",
+        "content/zh/Atoms/Finiteness of Imprints.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 45
+    },
+    {
+      "title": "Сострадательная психотерапия",
+      "paths": [
+        "content/Атомы/Сострадательная психотерапия.md",
+        "content/en/Атомы/Compassionate Psychotherapy.md",
+        "content/th/Atoms/Compassionate Psychotherapy.md",
+        "content/zh/Atoms/Compassionate Psychotherapy.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 46
+    },
+    {
+      "title": "Приверженность самоосвобождению",
+      "paths": [
+        "content/Атомы/Приверженность самоосвобождению.md",
+        "content/en/Атомы/Commitment to Self-Liberation.md",
+        "content/th/Atoms/Commitment to Self-Liberation.md",
+        "content/zh/Atoms/Commitment to Self-Liberation.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 47
+    },
+    {
+      "title": "Обусловленность любви к себе",
+      "paths": [
+        "content/Атомы/Обусловленность любви к себе.md",
+        "content/en/Атомы/Conditionality of Self-Love.md",
+        "content/th/Atoms/Conditionality of Self-Love.md",
+        "content/zh/Atoms/Conditionality of Self-Love.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 48
+    },
+    {
+      "title": "Принятие импринтов",
+      "paths": [
+        "content/Атомы/Принятие импринтов.md",
+        "content/en/Атомы/Acceptance of Imprints.md",
+        "content/th/Atoms/Acceptance of Imprints.md",
+        "content/zh/Atoms/Acceptance of Imprints.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 49
+    },
+    {
+      "title": "Социальное мироформирование",
+      "paths": [
+        "content/Атомы/Социальное мироформирование.md",
+        "content/en/Атомы/Social World-Shaping.md",
+        "content/th/Atoms/Social World-Shaping.md",
+        "content/zh/Atoms/Social World-Shaping.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 50
+    },
+    {
+      "title": "Безграничность ресурсов",
+      "paths": [
+        "content/Атомы/Безграничность ресурсов.md",
+        "content/en/Атомы/Boundlessness of Resources.md",
+        "content/th/Atoms/Boundlessness of Resources.md",
+        "content/zh/Atoms/Boundlessness of Resources.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 51
+    },
+    {
+      "title": "Помощи не будет",
+      "paths": [
+        "content/Атомы/Помощи не будет.md",
+        "content/en/Атомы/No Help Is Coming.md",
+        "content/th/Atoms/No Help Is Coming.md",
+        "content/zh/Atoms/No Help Is Coming.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 52
+    },
+    {
+      "title": "Самоподкрепление",
+      "paths": [
+        "content/Атомы/Самоподкрепление.md",
+        "content/en/Атомы/Self-Reinforcement.md",
+        "content/th/Atoms/Self-Reinforcement.md",
+        "content/zh/Atoms/Self-Reinforcement.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 53
+    },
+    {
+      "title": "Самомотивация",
+      "paths": [
+        "content/Атомы/Самомотивация.md",
+        "content/en/Атомы/Self-Motivation.md",
+        "content/th/Atoms/Self-Motivation.md",
+        "content/zh/Atoms/Self-Motivation.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 54
+    },
+    {
+      "title": "Внутреннее решение",
+      "paths": [
+        "content/Атомы/Внутреннее решение.md",
+        "content/en/Атомы/Inner Decision.md",
+        "content/th/Atoms/Inner Decision.md",
+        "content/zh/Atoms/Inner Decision.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 55
+    },
+    {
+      "title": "Само не изменится",
+      "paths": [
+        "content/Атомы/Само не изменится.md",
+        "content/en/Атомы/It Will Not Change on Its Own.md",
+        "content/th/Atoms/It Will Not Change on Its Own.md",
+        "content/zh/Atoms/It Will Not Change on Its Own.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 56
+    },
+    {
+      "title": "Игровой фрейм",
+      "paths": [
+        "content/Атомы/Игровой фрейм.md",
+        "content/en/Атомы/Play Frame.md",
+        "content/th/Atoms/Play Frame.md",
+        "content/zh/Atoms/Play Frame.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 57
+    },
+    {
+      "title": "Геймификация",
+      "paths": [
+        "content/Атомы/Геймификация.md",
+        "content/en/Атомы/Gamification.md",
+        "content/th/Atoms/Gamification.md",
+        "content/zh/Atoms/Gamification.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 58
+    },
+    {
+      "title": "Геймифицированность жизни",
+      "paths": [
+        "content/Атомы/Геймифицированность жизни.md",
+        "content/en/Атомы/Gamification of Life.md",
+        "content/th/Atoms/Gamification of Life.md",
+        "content/zh/Atoms/Gamification of Life.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 59
+    },
+    {
+      "title": "Доступность геймификации",
+      "paths": [
+        "content/Атомы/Доступность геймификации.md",
+        "content/en/Атомы/Availability of Gamification.md",
+        "content/th/Atoms/Availability of Gamification.md",
+        "content/zh/Atoms/Availability of Gamification.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 60
+    },
+    {
+      "title": "Принятие реальности",
+      "paths": [
+        "content/Атомы/Принятие реальности.md",
+        "content/en/Атомы/Acceptance of Reality.md",
+        "content/th/Atoms/Acceptance of Reality.md",
+        "content/zh/Atoms/Acceptance of Reality.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 61
+    },
+    {
+      "title": "Разочарование",
+      "paths": [
+        "content/Атомы/Разочарование.md",
+        "content/en/Атомы/Disappointment.md",
+        "content/th/Atoms/Disappointment.md",
+        "content/zh/Atoms/Disappointment.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 62
+    },
+    {
+      "title": "Примат первой позиции",
+      "paths": [
+        "content/Атомы/Примат первой позиции.md",
+        "content/en/Атомы/Primacy of the First Position.md",
+        "content/th/Atoms/Primacy of the First Position.md",
+        "content/zh/Atoms/Primacy of the First Position.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 63
+    },
+    {
+      "title": "Авторское вовлечение",
+      "paths": [
+        "content/Атомы/Авторское вовлечение.md",
+        "content/en/Атомы/Authorial Involvement.md",
+        "content/th/Atoms/Authorial Involvement.md",
+        "content/zh/Atoms/Authorial Involvement.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 64
+    },
+    {
+      "title": "Паннья",
+      "paths": [
+        "content/Атомы/Паннья.md",
+        "content/en/Атомы/Panna.md",
+        "content/th/Atoms/Panna.md",
+        "content/zh/Atoms/Panna.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 65
+    },
+    {
+      "title": "Паччатта",
+      "paths": [
+        "content/Атомы/Паччатта.md",
+        "content/en/Атомы/Paccatta.md",
+        "content/th/Atoms/Paccatta.md",
+        "content/zh/Atoms/Paccatta.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 66
+    },
+    {
+      "title": "Безусловность саматхи",
+      "paths": [
+        "content/Атомы/Безусловность саматхи.md",
+        "content/en/Атомы/Unconditionality of Samatha.md",
+        "content/th/Atoms/Unconditionality of Samatha.md",
+        "content/zh/Atoms/Unconditionality of Samatha.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 67
+    },
+    {
+      "title": "Нересурсное состояние",
+      "paths": [
+        "content/Атомы/Нересурсное состояние.md",
+        "content/en/Атомы/Unresourceful State.md",
+        "content/th/Atoms/Unresourceful State.md",
+        "content/zh/Atoms/Unresourceful State.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 68
+    },
+    {
+      "title": "Дезадаптивная защитная реакция",
+      "paths": [
+        "content/Атомы/Дезадаптивная защитная реакция.md",
+        "content/en/Атомы/Maladaptive Defensive Response.md",
+        "content/th/Atoms/Maladaptive Defensive Response.md",
+        "content/zh/Atoms/Maladaptive Defensive Response.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 69
+    },
+    {
+      "title": "Деполяризация состояний",
+      "paths": [
+        "content/Атомы/Деполяризация состояний.md",
+        "content/en/Атомы/Depolarization of States.md",
+        "content/th/Atoms/Depolarization of States.md",
+        "content/zh/Atoms/Depolarization of States.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 70
+    },
+    {
+      "title": "Приоритет безопасности",
+      "paths": [
+        "content/Атомы/Приоритет безопасности.md",
+        "content/en/Атомы/Priority of Safety.md",
+        "content/th/Atoms/Priority of Safety.md",
+        "content/zh/Atoms/Priority of Safety.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 71
+    },
+    {
+      "title": "Относительность состояния",
+      "paths": [
+        "content/Атомы/Относительность состояния.md",
+        "content/en/Атомы/Relativity of States.md",
+        "content/th/Atoms/Relativity of States.md",
+        "content/zh/Atoms/Relativity of States.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 72
+    },
+    {
+      "title": "Распознавание импринта",
+      "paths": [
+        "content/Атомы/Распознавание импринта.md",
+        "content/en/Атомы/Recognition of an Imprint.md",
+        "content/th/Atoms/Recognition of an Imprint.md",
+        "content/zh/Atoms/Recognition of an Imprint.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 73
+    },
+    {
+      "title": "Автономность реимпринтинга",
+      "paths": [
+        "content/Атомы/Автономность реимпринтинга.md",
+        "content/en/Атомы/Autonomy in Reimprinting.md",
+        "content/th/Atoms/Autonomy in Reimprinting.md",
+        "content/zh/Atoms/Autonomy in Reimprinting.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 74
+    },
+    {
+      "title": "Вербальное мышление",
+      "paths": [
+        "content/Атомы/Вербальное мышление.md",
+        "content/en/Атомы/Verbal Thinking.md",
+        "content/th/Atoms/Verbal Thinking.md",
+        "content/zh/Atoms/Verbal Thinking.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 75
+    },
+    {
+      "title": "Мышление по запросу",
+      "paths": [
+        "content/Атомы/Мышление по запросу.md",
+        "content/en/Атомы/Thinking on Demand.md",
+        "content/th/Atoms/Thinking on Demand.md",
+        "content/zh/Atoms/Thinking on Demand.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 76
+    },
+    {
+      "title": "Адаптивное закрепление",
+      "paths": [
+        "content/Атомы/Адаптивное закрепление.md",
+        "content/en/Атомы/Adaptive Consolidation.md",
+        "content/th/Atoms/Adaptive Consolidation.md",
+        "content/zh/Atoms/Adaptive Consolidation.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 77
+    },
+    {
+      "title": "Адаптивное закрепление импринта",
+      "paths": [
+        "content/Атомы/Адаптивное закрепление импринта.md",
+        "content/en/Атомы/Adaptive Consolidation of an Imprint.md",
+        "content/th/Atoms/Adaptive Consolidation of an Imprint.md",
+        "content/zh/Atoms/Adaptive Consolidation of an Imprint.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 78
+    },
+    {
+      "title": "Множественная диссоциация",
+      "paths": [
+        "content/Атомы/Множественная диссоциация.md",
+        "content/en/Атомы/Multiple Dissociation.md",
+        "content/th/Atoms/Multiple Dissociation.md",
+        "content/zh/Atoms/Multiple Dissociation.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 79
+    },
+    {
+      "title": "Предназначенность",
+      "paths": [
+        "content/Атомы/Предназначенность.md",
+        "content/en/Атомы/Predestination.md",
+        "content/th/Atoms/Predestination.md",
+        "content/zh/Atoms/Predestination.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 80
+    },
+    {
+      "title": "Автономное целеполагание",
+      "paths": [
+        "content/Атомы/Автономное целеполагание.md",
+        "content/en/Атомы/Autonomous Goal Setting.md",
+        "content/th/Atoms/Autonomous Goal Setting.md",
+        "content/zh/Atoms/Autonomous Goal Setting.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 81
+    },
+    {
+      "title": "Метацелеполагание",
+      "paths": [
+        "content/Атомы/Метацелеполагание.md",
+        "content/en/Атомы/Meta-Goal Setting.md",
+        "content/th/Atoms/Meta-Goal Setting.md",
+        "content/zh/Atoms/Meta-Goal Setting.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 82
+    },
+    {
+      "title": "Гетерономия",
+      "paths": [
+        "content/Атомы/Гетерономия.md",
+        "content/en/Атомы/Heteronomy.md",
+        "content/th/Atoms/Heteronomy.md",
+        "content/zh/Atoms/Heteronomy.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 83
+    },
+    {
+      "title": "Обезьяний ум",
+      "paths": [
+        "content/Атомы/Обезьяний ум.md",
+        "content/en/Атомы/Monkey Mind.md",
+        "content/th/Atoms/Monkey Mind.md",
+        "content/zh/Atoms/Monkey Mind.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 84
+    },
+    {
+      "title": "Дружба с бессознательным",
+      "paths": [
+        "content/Атомы/Дружба с бессознательным.md",
+        "content/en/Атомы/Friendship with the Unconscious.md",
+        "content/th/Atoms/Friendship with the Unconscious.md",
+        "content/zh/Atoms/Friendship with the Unconscious.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 85
+    },
+    {
+      "title": "Противостояние с бессознательным",
+      "paths": [
+        "content/Атомы/Противостояние с бессознательным.md",
+        "content/en/Атомы/Opposition to the Unconscious.md",
+        "content/th/Atoms/Opposition to the Unconscious.md",
+        "content/zh/Atoms/Opposition to the Unconscious.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 86
+    },
+    {
+      "title": "Дружба с частями",
+      "paths": [
+        "content/Атомы/Дружба с частями.md",
+        "content/en/Атомы/Friendship with Parts.md",
+        "content/th/Atoms/Friendship with Parts.md",
+        "content/zh/Atoms/Friendship with Parts.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 87
+    },
+    {
+      "title": "Самопротивостояние",
+      "paths": [
+        "content/Атомы/Самопротивостояние.md",
+        "content/en/Атомы/Self-Opposition.md",
+        "content/th/Atoms/Self-Opposition.md",
+        "content/zh/Atoms/Self-Opposition.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 88
+    },
+    {
+      "title": "Дружба с собой",
+      "paths": [
+        "content/Атомы/Дружба с собой.md",
+        "content/en/Атомы/Friendship with Oneself.md",
+        "content/th/Atoms/Friendship with Oneself.md",
+        "content/zh/Atoms/Friendship with Oneself.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 89
+    },
+    {
+      "title": "Самоатака",
+      "paths": [
+        "content/Атомы/Самоатака.md",
+        "content/en/Атомы/Self-Attack.md",
+        "content/th/Atoms/Self-Attack.md",
+        "content/zh/Atoms/Self-Attack.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 90
+    },
+    {
+      "title": "Самообвинение",
+      "paths": [
+        "content/Атомы/Самообвинение.md",
+        "content/en/Атомы/Self-Blame.md",
+        "content/th/Atoms/Self-Blame.md",
+        "content/zh/Atoms/Self-Blame.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 91
+    },
+    {
+      "title": "Самоуничижение",
+      "paths": [
+        "content/Атомы/Самоуничижение.md",
+        "content/en/Атомы/Self-Abasement.md",
+        "content/th/Atoms/Self-Abasement.md",
+        "content/zh/Atoms/Self-Abasement.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 92
+    },
+    {
+      "title": "Бессознательное как союзник",
+      "paths": [
+        "content/Атомы/Бессознательное как союзник.md",
+        "content/en/Атомы/The Unconscious as an Ally.md",
+        "content/th/Atoms/The Unconscious as an Ally.md",
+        "content/zh/Atoms/The Unconscious as an Ally.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 93
+    },
+    {
+      "title": "Нет плохих частей",
+      "paths": [
+        "content/Атомы/Нет плохих частей.md",
+        "content/en/Атомы/No Bad Parts.md",
+        "content/th/Atoms/No Bad Parts.md",
+        "content/zh/Atoms/No Bad Parts.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 94
+    },
+    {
+      "title": "Неконтингентная забота",
+      "paths": [
+        "content/Атомы/Неконтингентная забота.md",
+        "content/en/Атомы/Noncontingent Care.md",
+        "content/th/Atoms/Noncontingent Care.md",
+        "content/zh/Atoms/Noncontingent Care.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 95
+    },
+    {
+      "title": "Обусловленность получения заботы",
+      "paths": [
+        "content/Атомы/Обусловленность получения заботы.md",
+        "content/en/Атомы/Conditionality of Receiving Care.md",
+        "content/th/Atoms/Conditionality of Receiving Care.md",
+        "content/zh/Atoms/Conditionality of Receiving Care.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 96
+    },
+    {
+      "title": "Демонстрация беспомощности",
+      "paths": [
+        "content/Атомы/Демонстрация беспомощности.md",
+        "content/en/Атомы/Display of Helplessness.md",
+        "content/th/Atoms/Display of Helplessness.md",
+        "content/zh/Atoms/Display of Helplessness.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 97
+    },
+    {
+      "title": "Создание видимости",
+      "paths": [
+        "content/Атомы/Создание видимости.md",
+        "content/en/Атомы/Creating a False Impression.md",
+        "content/th/Atoms/Creating a False Impression.md",
+        "content/zh/Atoms/Creating a False Impression.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 98
+    },
+    {
+      "title": "Воспринимаемая забота",
+      "paths": [
+        "content/Атомы/Воспринимаемая забота.md",
+        "content/en/Атомы/Perceived Care.md",
+        "content/th/Atoms/Perceived Care.md",
+        "content/zh/Atoms/Perceived Care.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 99
+    },
+    {
+      "title": "Доступность заботы",
+      "paths": [
+        "content/Атомы/Доступность заботы.md",
+        "content/en/Атомы/Availability of Care.md",
+        "content/th/Atoms/Availability of Care.md",
+        "content/zh/Atoms/Availability of Care.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 100
+    },
+    {
+      "title": "Автономия одобрения",
+      "paths": [
+        "content/Атомы/Автономия одобрения.md",
+        "content/en/Атомы/Autonomy of Approval.md",
+        "content/th/Atoms/Autonomy of Approval.md",
+        "content/zh/Atoms/Autonomy of Approval.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 101
+    },
+    {
+      "title": "Поддержка",
+      "paths": [
+        "content/Атомы/Поддержка.md",
+        "content/en/Атомы/Support.md",
+        "content/th/Atoms/Support.md",
+        "content/zh/Atoms/Support.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 102
+    },
+    {
+      "title": "Оказываемая поддержка",
+      "paths": [
+        "content/Атомы/Оказываемая поддержка.md",
+        "content/en/Атомы/Providing Support.md",
+        "content/th/Atoms/Providing Support.md",
+        "content/zh/Atoms/Providing Support.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 103
+    },
+    {
+      "title": "Я на твоей стороне",
+      "paths": [
+        "content/Атомы/Я на твоей стороне.md",
+        "content/en/Атомы/I Am on Your Side.md",
+        "content/th/Atoms/I Am on Your Side.md",
+        "content/zh/Atoms/I Am on Your Side.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 104
+    },
+    {
+      "title": "Я на своей стороне",
+      "paths": [
+        "content/Атомы/Я на своей стороне.md",
+        "content/en/Атомы/I Am on My Own Side.md",
+        "content/th/Atoms/I Am on My Own Side.md",
+        "content/zh/Atoms/I Am on My Own Side.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 105
+    },
+    {
+      "title": "Опора",
+      "paths": [
+        "content/Атомы/Опора.md",
+        "content/en/Атомы/Reliance.md",
+        "content/th/Atoms/Reliance.md",
+        "content/zh/Atoms/Reliance.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 106
+    },
+    {
+      "title": "Внутренняя опора",
+      "paths": [
+        "content/Атомы/Внутренняя опора.md",
+        "content/en/Атомы/Inner Reliance.md",
+        "content/th/Atoms/Inner Reliance.md",
+        "content/zh/Atoms/Inner Reliance.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 107
+    },
+    {
+      "title": "Внутренняя безопасность",
+      "paths": [
+        "content/Атомы/Внутренняя безопасность.md",
+        "content/en/Атомы/Inner Safety.md",
+        "content/th/Atoms/Inner Safety.md",
+        "content/zh/Atoms/Inner Safety.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 108
+    },
+    {
+      "title": "Вынужденность изменений",
+      "paths": [
+        "content/Атомы/Вынужденность изменений.md",
+        "content/en/Атомы/Change by Necessity.md",
+        "content/th/Atoms/Change by Necessity.md",
+        "content/zh/Atoms/Change by Necessity.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 109
+    },
+    {
+      "title": "Санкхата",
+      "paths": [
+        "content/Атомы/Санкхата.md",
+        "content/en/Атомы/Sankhata.md",
+        "content/th/Atoms/Sankhata.md",
+        "content/zh/Atoms/Sankhata.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 110
+    },
+    {
+      "title": "Ниббида",
+      "paths": [
+        "content/Атомы/Ниббида.md",
+        "content/en/Атомы/Nibbida.md",
+        "content/th/Atoms/Nibbida.md",
+        "content/zh/Atoms/Nibbida.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 111
+    },
+    {
+      "title": "Иллюзия зависимости",
+      "paths": [
+        "content/Атомы/Иллюзия зависимости.md",
+        "content/en/Атомы/Illusion of Dependence.md",
+        "content/th/Atoms/Illusion of Dependence.md",
+        "content/zh/Atoms/Illusion of Dependence.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 112
+    },
+    {
+      "title": "Иммунитетность",
+      "paths": [
+        "content/Атомы/Иммунитетность.md",
+        "content/en/Атомы/Immunity from Interference.md",
+        "content/th/Atoms/Immunity from Interference.md",
+        "content/zh/Atoms/Immunity from Interference.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 113
+    },
+    {
+      "title": "Неприкосновенность",
+      "paths": [
+        "content/Атомы/Неприкосновенность.md",
+        "content/en/Атомы/Inviolability.md",
+        "content/th/Atoms/Inviolability.md",
+        "content/zh/Atoms/Inviolability.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 114
+    },
+    {
+      "title": "Сервитус",
+      "paths": [
+        "content/Атомы/Сервитус.md",
+        "content/en/Атомы/Servitus.md",
+        "content/th/Atoms/Servitus.md",
+        "content/zh/Atoms/Servitus.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 115
+    },
+    {
+      "title": "Сервилизм",
+      "paths": [
+        "content/Атомы/Сервилизм.md",
+        "content/en/Атомы/Servility.md",
+        "content/th/Atoms/Servility.md",
+        "content/zh/Atoms/Servility.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 116
+    },
+    {
+      "title": "Деоблигаторность",
+      "paths": [
+        "content/Атомы/Деоблигаторность.md",
+        "content/en/Атомы/Deobligatoriness.md",
+        "content/th/Atoms/Deobligatoriness.md",
+        "content/zh/Atoms/Deobligatoriness.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 117
+    },
+    {
+      "title": "Чувство задолженности",
+      "paths": [
+        "content/Атомы/Чувство задолженности.md",
+        "content/en/Атомы/Sense of Indebtedness.md",
+        "content/th/Atoms/Sense of Indebtedness.md",
+        "content/zh/Atoms/Sense of Indebtedness.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 118
+    },
+    {
+      "title": "Телос",
+      "paths": [
+        "content/Атомы/Телос.md",
+        "content/en/Атомы/Telos.md",
+        "content/th/Atoms/Telos.md",
+        "content/zh/Atoms/Telos.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 119
+    },
+    {
+      "title": "Альтруистическая мотивация",
+      "paths": [
+        "content/Атомы/Альтруистическая мотивация.md",
+        "content/en/Атомы/Altruistic Motivation.md",
+        "content/th/Atoms/Altruistic Motivation.md",
+        "content/zh/Atoms/Altruistic Motivation.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 120
+    },
+    {
+      "title": "Исходная конфигурация психики",
+      "paths": [
+        "content/Атомы/Исходная конфигурация психики.md",
+        "content/en/Атомы/Initial Configuration of the Psyche.md",
+        "content/th/Atoms/Initial Configuration of the Psyche.md",
+        "content/zh/Atoms/Initial Configuration of the Psyche.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 121
+    },
+    {
+      "title": "Авторство изменений",
+      "paths": [
+        "content/Атомы/Авторство изменений.md",
+        "content/en/Атомы/Authorship of Change.md",
+        "content/th/Atoms/Authorship of Change.md",
+        "content/zh/Atoms/Authorship of Change.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 122
+    },
+    {
+      "title": "Уважение",
+      "paths": [
+        "content/Атомы/Уважение.md",
+        "content/en/Атомы/Respect.md",
+        "content/th/Atoms/Respect.md",
+        "content/zh/Atoms/Respect.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 123
+    },
+    {
+      "title": "Признанность",
+      "paths": [
+        "content/Атомы/Признанность.md",
+        "content/en/Атомы/Feeling Acknowledged.md",
+        "content/th/Atoms/Feeling Acknowledged.md",
+        "content/zh/Atoms/Feeling Acknowledged.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 124
+    },
+    {
+      "title": "Стыд",
+      "paths": [
+        "content/Атомы/Стыд.md",
+        "content/en/Атомы/Shame.md",
+        "content/th/Atoms/Shame.md",
+        "content/zh/Atoms/Shame.md"
+      ],
+      "published": "2026-12-15T02:33:04+07:00",
+      "publicationOrder": 125
     }
   ]
 }

@@ -1,8 +1,8 @@
 ---
-title: "Conditionality of Care"
+title: "Conditionality of Giving Care"
 created: 2026-11-30T19:54:13+07:00
 published: 2026-11-30T19:54:13+07:00
 publicationOrder: 55
 ---
 
-Conditionality of care is a form of [[Scarcity mindset|scarcity thinking]] in which getting something in return is [[Unconditional Care|mistakenly]] seen as a prerequisite for [[Care|care]].
+The conditionality of giving care is a form of the [[Scarcity mindset|scarcity mindset]] in which receiving a benefit in return is [[Noncontingent Care|mistakenly]] seen as a necessary condition for giving [[Care|care]].

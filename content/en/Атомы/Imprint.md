@@ -3,4 +3,4 @@ title: Imprint
 created: 2026-02-06T14:20:39+07:00
 ---
 
-An imprint is a pattern of reaction fixed in past experience, always originating in [[Fear|fear]], that is automatically activated in the present outside direct perception of [[Reality|reality]]; in the research, [[1st-level imprint|1st-level imprints]] and [[2nd-level imprint|2nd-level imprints]] are distinguished, and [[Psychotherapy|psychotherapy]] is considered a process of identifying and eliminating imprints.
+An imprint is a response pattern fixed in the psyche through past experience and always rooted in [[Fear|fear]]. When [[Imprint Activation|activated]], it [[Mind automatism|automatically]] reproduces the behavioral responses or [[Submodal state|states]] it has fixed, including [[Unresourceful State|unresourceful ones]].

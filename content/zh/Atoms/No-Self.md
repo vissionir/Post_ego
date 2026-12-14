@@ -4,4 +4,4 @@ created: 2026-08-23T15:30:42+07:00
 lang: zh-CN
 ---
 
-“我”的不存在是因[[zh/Atoms/Awakening|觉醒]]而产生的一种处境，其中发现“我”并不存在：只有[[zh/Atoms/Presence|正在发生的一切]]。
+“我”的不存在是[[zh/Atoms/Awakening|觉醒]]之后出现的一种情形，主体发现[[zh/Atoms/Anatta|并不存在恒常、独立的“我”]]。

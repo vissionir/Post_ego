@@ -6,4 +6,4 @@ publicationOrder: 72
 lang: zh-CN
 ---
 
-有条件的自我价值感是一种[[zh/Atoms/Illusion of the Mind|心智幻象]]：主体感到自身的价值取决于自己是否符合[[zh/Atoms/Desired Ideal Self|理想自我]]，[[zh/Atoms/Evaluative Sovereignty|误将]]理想自我当作[[zh/Atoms/External Locus of Evaluation|外在评价源]]。这一幻象通过[[zh/Atoms/Unconditional Worth|无条件价值]]而消散。
+有条件的自我价值感是一种[[zh/Atoms/Illusion of the Mind|心智幻象]]，主体感到自身价值取决于是否符合[[zh/Atoms/Self-Model|某种自我表象]]，并[[zh/Atoms/Evaluative Sovereignty|误将]]该表象当作[[zh/Atoms/External Locus of Evaluation|外在的评价来源]]。这一幻象通过[[zh/Atoms/Unconditional Worth|无条件价值]]而消散。

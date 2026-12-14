@@ -6,4 +6,4 @@ publicationOrder: 0
 lang: zh-CN
 ---
 
-放下自我是[[zh/Atoms/Letting Go|停止维持]]将[[zh/Atoms/Ego|自我]]视为“我”的认定，由此发生[[zh/Atoms/Disidentification|解认同]]。
+放下自我意味着[[zh/Atoms/Letting Go|不再]][[zh/Atoms/Clinging to the I|执取“我”]]，由此发生[[zh/Atoms/Disidentification|去认同]]。

@@ -6,4 +6,4 @@ publicationOrder: 74
 lang: zh-CN
 ---
 
-自我肯定是将评价系于[[zh/Atoms/External Locus of Evaluation|外在评价源]]所产生的行为后果：主体的活动旨在通过[[zh/Atoms/Contingent Self-Worth|符合理想自我]]或[[zh/Atoms/Conditioned Worth|获得外部权威的肯定]]，来证明自己的重要性和价值。
+自我肯定是[[zh/Atoms/External Locus of Evaluation|外在评价源]]在行为上的结果，主体通过[[zh/Atoms/Contingent Self-Worth|符合某种自我表象]]或[[zh/Atoms/Conditioned Worth|获得外部权威的认可]]来证实自身的重要性和价值。
