@@ -6,4 +6,4 @@ publicationOrder: 55
 lang: zh-CN
 ---
 
-内在决定是一次[[zh/Atoms/Volition|意志行为]]。
+内在决定是主体表达[[zh/Atoms/Will|意志]]并借此作出[[zh/Atoms/Choice|选择]]的行为。

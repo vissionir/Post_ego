@@ -5,4 +5,4 @@ published: 2026-12-15T02:33:04+07:00
 publicationOrder: 103
 ---
 
-Providing support is a form of [[Support|support]] expressed in an [[Volition|intentional]] act undertaken in another person's interests and directed toward their well-being.
+Providing support is a form of [[Support|support]] expressed in an [[Inner Decision|intentional]] act undertaken in another person's interests and directed toward their well-being.

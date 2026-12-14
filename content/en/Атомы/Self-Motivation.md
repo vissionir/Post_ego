@@ -5,4 +5,4 @@ published: 2026-12-15T02:33:04+07:00
 publicationOrder: 54
 ---
 
-Self-motivation is a form of [[Self-Management|self-management]] in which one [[Volition|deliberately]] develops and strengthens the [[Motivation|motivation]] to act in a chosen direction through [[Self-Tuning|self-tuning]].
+Self-motivation is a form of [[Self-Management|self-management]] in which one [[Inner Decision|deliberately]] develops and strengthens the [[Motivation|motivation]] to act in a chosen direction through [[Self-Tuning|self-tuning]].

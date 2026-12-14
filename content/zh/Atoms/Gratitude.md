@@ -6,4 +6,4 @@ publicationOrder: 60
 lang: zh-CN
 ---
 
-感恩是主体在受惠后，为了他人的[[zh/Atoms/Well-Being|安好]]而[[zh/Atoms/Voluntariness|自愿]]、[[zh/Atoms/Volition|有意]]采取的行动。
+感恩是主体在受惠后，为了他人的[[zh/Atoms/Well-Being|安好]]而[[zh/Atoms/Voluntariness|自愿]]、[[zh/Atoms/Inner Decision|有意]]采取的行动。

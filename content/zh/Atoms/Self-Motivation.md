@@ -6,4 +6,4 @@ publicationOrder: 54
 lang: zh-CN
 ---
 
-自我激励是[[zh/Atoms/Self-Management|自我管理]]的一种形式，主体通过[[zh/Atoms/Self-Tuning|自我调谐]]，[[zh/Atoms/Volition|有意]]培养并增强朝选定方向行动的[[zh/Atoms/Motivation|动机]]。
+自我激励是[[zh/Atoms/Self-Management|自我管理]]的一种形式，主体通过[[zh/Atoms/Self-Tuning|自我调谐]]，[[zh/Atoms/Inner Decision|有意]]培养并增强朝选定方向行动的[[zh/Atoms/Motivation|动机]]。

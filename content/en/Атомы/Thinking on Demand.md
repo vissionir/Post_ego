@@ -5,4 +5,4 @@ published: 2026-12-15T02:33:04+07:00
 publicationOrder: 76
 ---
 
-Thinking on demand is a form of [[Power over the Mind|power over the mind]] in which [[Verbal Thinking|verbal thinking]] does not arise spontaneously but is [[Volition|deliberately initiated]] by a request one formulates and addresses to the [[Mind|mind]].
+Thinking on demand is a form of [[Power over the Mind|power over the mind]] in which [[Verbal Thinking|verbal thinking]] does not arise spontaneously but is [[Inner Decision|deliberately initiated]] by a request one formulates and addresses to the [[Mind|mind]].

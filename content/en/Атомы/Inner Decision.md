@@ -5,4 +5,4 @@ published: 2026-12-15T02:33:04+07:00
 publicationOrder: 55
 ---
 
-An inner decision is an act of [[Volition|volition]].
+An inner decision is an act of [[Will|will]] through which the subject makes a [[Choice|choice]].

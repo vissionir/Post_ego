@@ -6,4 +6,4 @@ publicationOrder: 103
 lang: zh-CN
 ---
 
-提供支持是[[zh/Atoms/Support|支持]]的一种形式，表现为出于他人的利益、以增进其福祉为目的而[[zh/Atoms/Volition|有意]]采取的行动。
+提供支持是[[zh/Atoms/Support|支持]]的一种形式，表现为出于他人的利益、以增进其福祉为目的而[[zh/Atoms/Inner Decision|有意]]采取的行动。

@@ -6,4 +6,4 @@ publicationOrder: 124
 lang: zh-CN
 ---
 
-业是[[zh/Atoms/Causality|产生后果]]的[[zh/Atoms/Volition|有意]]行动。
+业是[[zh/Atoms/Causality|产生后果]]的[[zh/Atoms/Inner Decision|有意]]行动。
