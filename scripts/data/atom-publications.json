@@ -4494,6 +4494,17 @@
       ],
       "published": "2026-12-15T15:06:35+07:00",
       "publicationOrder": 0
+    },
+    {
+      "title": "Индуктивный сталкинг",
+      "paths": [
+        "content/Атомы/Индуктивный сталкинг.md",
+        "content/en/Атомы/Inductive Stalking.md",
+        "content/th/Atoms/Inductive Stalking.md",
+        "content/zh/Atoms/Inductive Stalking.md"
+      ],
+      "published": "2026-12-15T16:52:55+07:00",
+      "publicationOrder": 0
     }
   ]
 }
