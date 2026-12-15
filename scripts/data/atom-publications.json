@@ -4483,6 +4483,17 @@
       ],
       "published": "2026-12-15T13:23:39+07:00",
       "publicationOrder": 1
+    },
+    {
+      "title": "Иллюзия благоприятного будущего",
+      "paths": [
+        "content/Атомы/Иллюзия благоприятного будущего.md",
+        "content/en/Атомы/Illusion of a Favorable Future.md",
+        "content/th/Atoms/Illusion of a Favorable Future.md",
+        "content/zh/Atoms/Illusion of a Favorable Future.md"
+      ],
+      "published": "2026-12-15T15:06:35+07:00",
+      "publicationOrder": 0
     }
   ]
 }
