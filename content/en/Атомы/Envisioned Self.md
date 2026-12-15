@@ -5,4 +5,4 @@ published: 2026-12-15T02:33:04+07:00
 publicationOrder: 40
 ---
 
-The envisioned self is a form of the [[Self-Model|self-model]] that represents who one [[Free Choice|chooses]] to become.
+The envisioned self is a form of the [[Self-Model|self-model]] that represents who one [[Choice|chooses]] to become.

@@ -6,4 +6,4 @@ publicationOrder: 40
 lang: zh-CN
 ---
 
-构想自我是[[zh/Atoms/Self-Model|自我模型]]的一种形式，反映主体[[zh/Atoms/Free Choice|选择]]成为什么样的人。
+构想自我是[[zh/Atoms/Self-Model|自我模型]]的一种形式，反映主体[[zh/Atoms/Choice|选择]]成为什么样的人。
