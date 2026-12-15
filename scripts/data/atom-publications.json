@@ -4461,6 +4461,28 @@
       ],
       "published": "2026-12-15T02:33:04+07:00",
       "publicationOrder": 125
+    },
+    {
+      "title": "Иллюзия избытка времени",
+      "paths": [
+        "content/Атомы/Иллюзия избытка времени.md",
+        "content/en/Атомы/Illusion of Surplus Time.md",
+        "content/th/Atoms/Illusion of Surplus Time.md",
+        "content/zh/Atoms/Illusion of Surplus Time.md"
+      ],
+      "published": "2026-12-15T13:23:39+07:00",
+      "publicationOrder": 0
+    },
+    {
+      "title": "Иллюзия временности",
+      "paths": [
+        "content/Атомы/Иллюзия временности.md",
+        "content/en/Атомы/Illusion of Temporariness.md",
+        "content/th/Atoms/Illusion of Temporariness.md",
+        "content/zh/Atoms/Illusion of Temporariness.md"
+      ],
+      "published": "2026-12-15T13:23:39+07:00",
+      "publicationOrder": 1
     }
   ]
 }
