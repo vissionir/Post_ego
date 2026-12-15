@@ -4538,6 +4538,17 @@
       ],
       "published": "2026-12-15T20:09:00+07:00",
       "publicationOrder": 2
+    },
+    {
+      "title": "Примат авторства",
+      "paths": [
+        "content/Атомы/Примат авторства.md",
+        "content/en/Атомы/Primacy of Authorship.md",
+        "content/th/Atoms/Primacy of Authorship.md",
+        "content/zh/Atoms/Primacy of Authorship.md"
+      ],
+      "published": "2026-12-15T20:27:41+07:00",
+      "publicationOrder": 0
     }
   ]
 }
