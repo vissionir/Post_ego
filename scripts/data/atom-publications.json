@@ -4505,6 +4505,39 @@
       ],
       "published": "2026-12-15T16:52:55+07:00",
       "publicationOrder": 0
+    },
+    {
+      "title": "Горизонт планирования",
+      "paths": [
+        "content/Атомы/Горизонт планирования.md",
+        "content/en/Атомы/Planning Horizon.md",
+        "content/th/Atoms/Planning Horizon.md",
+        "content/zh/Atoms/Planning Horizon.md"
+      ],
+      "published": "2026-12-15T20:09:00+07:00",
+      "publicationOrder": 0
+    },
+    {
+      "title": "Временная близорукость",
+      "paths": [
+        "content/Атомы/Временная близорукость.md",
+        "content/en/Атомы/Temporal Myopia.md",
+        "content/th/Atoms/Temporal Myopia.md",
+        "content/zh/Atoms/Temporal Myopia.md"
+      ],
+      "published": "2026-12-15T20:09:00+07:00",
+      "publicationOrder": 1
+    },
+    {
+      "title": "Туннелирование внимания",
+      "paths": [
+        "content/Атомы/Туннелирование внимания.md",
+        "content/en/Атомы/Attentional Tunneling.md",
+        "content/th/Atoms/Attentional Tunneling.md",
+        "content/zh/Atoms/Attentional Tunneling.md"
+      ],
+      "published": "2026-12-15T20:09:00+07:00",
+      "publicationOrder": 2
     }
   ]
 }

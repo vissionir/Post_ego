@@ -6,4 +6,4 @@ publicationOrder: 4
 lang: zh-CN
 ---
 
-承担责任的自主权是[[zh/Atoms/Author position|作者立场]]下的一种状态，主体将承担[[zh/Atoms/Responsibility|责任]]体验为一种[[zh/Atoms/Voluntariness|自愿的]]行为，而自己是这一行为唯一的[[zh/Atoms/Source|源头]]。
+承担责任的自主权是[[zh/Atoms/Sovereignty|主权性]]的一种形式，主体将承担[[zh/Atoms/Responsibility|责任]]体验为一种[[zh/Atoms/Voluntariness|自愿的]]行为，而自己是这一行为唯一的[[zh/Atoms/Source|源头]]。
