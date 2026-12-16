@@ -6,4 +6,4 @@ publicationOrder: 61
 lang: zh-CN
 ---
 
-照护是[[zh/Atoms/Voluntariness|自愿]]承担[[zh/Atoms/Care|照顾]]另一个人的[[zh/Atoms/Responsibility|责任]]。
+照护是[[zh/Atoms/Voluntariness|自愿]]承担[[zh/Atoms/Care|照顾]]另一个生命的[[zh/Atoms/Responsibility|责任]]。

@@ -4551,9 +4551,9 @@
       "publicationOrder": 0
     },
     {
-      "title": "Разворачивание миссии",
+      "title": "Интеграция миссии",
       "paths": [
-        "content/Атомы/Разворачивание миссии.md",
+        "content/Атомы/Интеграция миссии.md",
         "content/en/Атомы/Unfolding of the Mission.md",
         "content/th/Atoms/Unfolding of the Mission.md",
         "content/zh/Atoms/Unfolding of the Mission.md"
@@ -4626,6 +4626,61 @@
       ],
       "published": "2026-12-16T14:51:27+07:00",
       "publicationOrder": 0
+    },
+    {
+      "title": "Бремя",
+      "paths": [
+        "content/Атомы/Бремя.md",
+        "content/en/Атомы/Burden.md",
+        "content/th/Atoms/Burden.md",
+        "content/zh/Atoms/Burden.md"
+      ],
+      "published": "2026-12-16T22:27:36+07:00",
+      "publicationOrder": 0
+    },
+    {
+      "title": "Экзистенциальная пустота",
+      "paths": [
+        "content/Атомы/Экзистенциальная пустота.md",
+        "content/en/Атомы/Existential Emptiness.md",
+        "content/th/Atoms/Existential Emptiness.md",
+        "content/zh/Atoms/Existential Emptiness.md"
+      ],
+      "published": "2026-12-16T22:27:36+07:00",
+      "publicationOrder": 1
+    },
+    {
+      "title": "Экзистенциальный переход",
+      "paths": [
+        "content/Атомы/Экзистенциальный переход.md",
+        "content/en/Атомы/Existential Transition.md",
+        "content/th/Atoms/Existential Transition.md",
+        "content/zh/Atoms/Existential Transition.md"
+      ],
+      "published": "2026-12-16T22:27:36+07:00",
+      "publicationOrder": 2
+    },
+    {
+      "title": "Биологическое существование",
+      "paths": [
+        "content/Атомы/Биологическое существование.md",
+        "content/en/Атомы/Biological Existence.md",
+        "content/th/Atoms/Biological Existence.md",
+        "content/zh/Atoms/Biological Existence.md"
+      ],
+      "published": "2026-12-16T22:27:36+07:00",
+      "publicationOrder": 3
+    },
+    {
+      "title": "Экзистенциальная ответственность",
+      "paths": [
+        "content/Атомы/Экзистенциальная ответственность.md",
+        "content/en/Атомы/Existential Responsibility.md",
+        "content/th/Atoms/Existential Responsibility.md",
+        "content/zh/Atoms/Existential Responsibility.md"
+      ],
+      "published": "2026-12-16T22:27:36+07:00",
+      "publicationOrder": 4
     }
   ]
 }

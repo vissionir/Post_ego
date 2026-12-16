@@ -87,6 +87,7 @@ for (const [ru, en] of Object.entries(atoms)) {
 
 // Historical names and merged atoms retained as redirects.
 for (const [oldName, current] of [
+  ["Разворачивание-миссии", "unfolding-of-the-mission"],
   ["Любовь-к-людям", "metta"],
   ["Love-for-People", "metta"],
   ["Trust-in-Oneself", "self-trust"],
