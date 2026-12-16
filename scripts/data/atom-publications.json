@@ -4571,6 +4571,50 @@
       ],
       "published": "2026-12-16T10:32:24+07:00",
       "publicationOrder": 1
+    },
+    {
+      "title": "Любовь к людям",
+      "paths": [
+        "content/Атомы/Любовь к людям.md",
+        "content/en/Атомы/Love for People.md",
+        "content/th/Atoms/Love for People.md",
+        "content/zh/Atoms/Love for People.md"
+      ],
+      "published": "2026-12-16T13:57:29+07:00",
+      "publicationOrder": 0
+    },
+    {
+      "title": "Любовь к жизни",
+      "paths": [
+        "content/Атомы/Любовь к жизни.md",
+        "content/en/Атомы/Love for Life.md",
+        "content/th/Atoms/Love for Life.md",
+        "content/zh/Atoms/Love for Life.md"
+      ],
+      "published": "2026-12-16T13:57:29+07:00",
+      "publicationOrder": 1
+    },
+    {
+      "title": "Безусловность любви к жизни",
+      "paths": [
+        "content/Атомы/Безусловность любви к жизни.md",
+        "content/en/Атомы/Unconditionality of Love for Life.md",
+        "content/th/Atoms/Unconditionality of Love for Life.md",
+        "content/zh/Atoms/Unconditionality of Love for Life.md"
+      ],
+      "published": "2026-12-16T13:57:29+07:00",
+      "publicationOrder": 2
+    },
+    {
+      "title": "Жизнь прекрасна",
+      "paths": [
+        "content/Атомы/Жизнь прекрасна.md",
+        "content/en/Атомы/Life Is Beautiful.md",
+        "content/th/Atoms/Life Is Beautiful.md",
+        "content/zh/Atoms/Life Is Beautiful.md"
+      ],
+      "published": "2026-12-16T13:57:29+07:00",
+      "publicationOrder": 3
     }
   ]
 }
