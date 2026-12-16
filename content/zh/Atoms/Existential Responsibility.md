@@ -6,4 +6,4 @@ publicationOrder: 4
 lang: zh-CN
 ---
 
-存在责任是一种对实现[[zh/Atoms/Existential Choice|所选择的]][[zh/Atoms/Mission|使命]]的[[zh/Atoms/Responsibility|责任]]，它导向使命的[[zh/Atoms/Unfolding of the Mission|整合]]。
+存在责任是一种对实现[[zh/Atoms/Existential Choice|所选择的]][[zh/Atoms/Mission|使命]]的[[zh/Atoms/Responsibility|责任]]，它为使命的[[zh/Atoms/Unfolding of the Mission|整合]]创造条件。
