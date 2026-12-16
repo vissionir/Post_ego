@@ -85,8 +85,10 @@ for (const [ru, en] of Object.entries(atoms)) {
   }
 }
 
-// Confirmed old names retained in the corresponding source frontmatter.
+// Historical names and merged atoms retained as redirects.
 for (const [oldName, current] of [
+  ["Любовь-к-людям", "metta"],
+  ["Love-for-People", "metta"],
   ["Trust-in-Oneself", "self-trust"],
   ["Безопасность-среды", "safety-of-the-environment"],
   ["Итеративное-разотождествление", "iterative-deidentification"],
@@ -118,6 +120,7 @@ for (const [oldName, current] of [
 }
 
 for (const lang of languages) {
+  register(`${lang}/atoms/love-for-people`, `${lang}/atoms/metta` as FullSlug)
   register(`${lang}/atoms/jhana`, `${lang}/atoms/four-jhanas` as FullSlug)
   register(`${lang}/atoms/suchness`, `${lang}/atoms/direct-seeing` as FullSlug)
   register(`${lang}/atoms/radical-acceptance`, `${lang}/atoms/self-acceptance` as FullSlug)

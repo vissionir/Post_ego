@@ -156,6 +156,17 @@ test("merged radical acceptance routes resolve to self-acceptance in every langu
   }
 })
 
+test("merged love for people routes resolve to metta in every language", () => {
+  for (const language of languages) {
+    const expected = `${language}/atoms/metta`
+    const prefix = siteLanguages[language].atomPrefix
+    assert.equal(canonicalRoute(`${language}/atoms/love-for-people`), expected)
+    assert.equal(canonicalRoute(`${prefix}Love-for-People`), expected)
+    assert.equal(canonicalRoute(`${prefix}Любовь-к-людям`), expected)
+    assert(routeAliases(expected as FullSlug).includes(`${language}/atoms/love-for-people`))
+  }
+})
+
 test("encoded, folder and mixed-language legacy URLs resolve without loops", () => {
   assert.equal(publicPath("/"), "/ru/")
   assert.equal(publicPath("/Атомы/"), "/ru/atoms/")

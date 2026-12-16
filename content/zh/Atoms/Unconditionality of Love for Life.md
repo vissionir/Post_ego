@@ -6,4 +6,4 @@ publicationOrder: 2
 lang: zh-CN
 ---
 
-对生命之爱的无条件性是一种[[zh/Atoms/Presupposition|预设]]，据此，主体体验到自身是[[zh/Atoms/Love for Life|对生命之爱]]的[[zh/Atoms/Source|源头]]，并不使这份爱依赖于境遇。
+对生命之爱的无条件性是一种[[zh/Atoms/Presupposition|预设]]，据此，主体体验到自身是[[zh/Atoms/Love for Life|对生命之爱]]的[[zh/Atoms/Source|源头]]，并不使这份爱依赖于[[zh/Atoms/External Instance|外部权威]]。
