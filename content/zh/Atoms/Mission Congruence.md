@@ -4,4 +4,4 @@ created: 2026-05-11T21:32:23+07:00
 lang: zh-CN
 ---
 
-使命一致性是一种[[zh/Atoms/Congruence|一致性]]状态，在其中，[[zh/Atoms/Mission|使命]]不再被体验为外在指引，而成为[[zh/Atoms/Intention|意图]]。
+使命一致性是[[zh/Atoms/Congruence|一致性]]的一种形式，在其中，对[[zh/Atoms/Mission|使命]]的内在体验与其[[zh/Atoms/Existential transmission|外在表达]]相符。

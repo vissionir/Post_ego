@@ -4615,6 +4615,17 @@
       ],
       "published": "2026-12-16T13:57:29+07:00",
       "publicationOrder": 3
+    },
+    {
+      "title": "Переход к миссии",
+      "paths": [
+        "content/Атомы/Переход к миссии.md",
+        "content/en/Атомы/Transition to the Mission.md",
+        "content/th/Atoms/Transition to the Mission.md",
+        "content/zh/Atoms/Transition to the Mission.md"
+      ],
+      "published": "2026-12-16T14:51:27+07:00",
+      "publicationOrder": 0
     }
   ]
 }
