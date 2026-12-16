@@ -4549,6 +4549,28 @@
       ],
       "published": "2026-12-15T20:27:41+07:00",
       "publicationOrder": 0
+    },
+    {
+      "title": "Разворачивание миссии",
+      "paths": [
+        "content/Атомы/Разворачивание миссии.md",
+        "content/en/Атомы/Unfolding of the Mission.md",
+        "content/th/Atoms/Unfolding of the Mission.md",
+        "content/zh/Atoms/Unfolding of the Mission.md"
+      ],
+      "published": "2026-12-16T10:32:24+07:00",
+      "publicationOrder": 0
+    },
+    {
+      "title": "Экзистенциальная направленность",
+      "paths": [
+        "content/Атомы/Экзистенциальная направленность.md",
+        "content/en/Атомы/Existential Orientation.md",
+        "content/th/Atoms/Existential Orientation.md",
+        "content/zh/Atoms/Existential Orientation.md"
+      ],
+      "published": "2026-12-16T10:32:24+07:00",
+      "publicationOrder": 1
     }
   ]
 }
