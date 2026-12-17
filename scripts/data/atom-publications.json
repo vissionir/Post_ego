@@ -4681,6 +4681,17 @@
       ],
       "published": "2026-12-16T22:27:36+07:00",
       "publicationOrder": 4
+    },
+    {
+      "title": "Смерть как советчик",
+      "paths": [
+        "content/Атомы/Смерть как советчик.md",
+        "content/en/Атомы/Death as an Adviser.md",
+        "content/th/Atoms/Death as an Adviser.md",
+        "content/zh/Atoms/Death as an Adviser.md"
+      ],
+      "published": "2026-12-17T14:41:35+07:00",
+      "publicationOrder": 0
     }
   ]
 }
