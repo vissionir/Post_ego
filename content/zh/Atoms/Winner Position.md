@@ -6,4 +6,4 @@ publicationOrder: 5
 lang: zh-CN
 ---
 
-胜利者立场是[[zh/Atoms/Will to Power|权力意志]]的一种表现：主体从[[zh/Atoms/Author position|作者立场]]出发，[[zh/Atoms/Choice|选择]]成为[[zh/Atoms/Winner|胜利者]]。
+胜利者立场是[[zh/Atoms/Will to Power|权力意志]]的一种表现：主体从[[zh/Atoms/Author position|作者立场]]出发，[[zh/Atoms/Choice|选择]]成为[[zh/Atoms/Winner|胜利者]]，从而为[[zh/Atoms/Victory over Oneself|战胜自我]]创造条件。
