@@ -4698,6 +4698,105 @@
       "paths": ["content/Атомы/Зрелая любовь.md","content/en/Атомы/Mature Love.md","content/th/Atoms/Mature Love.md","content/zh/Atoms/Mature Love.md"],
       "published": "2026-12-18T18:56:13+07:00",
       "publicationOrder": 0
+    },
+    {
+      "title": "Победитель",
+      "paths": [
+        "content/Атомы/Победитель.md",
+        "content/en/Атомы/Winner.md",
+        "content/th/Atoms/Winner.md",
+        "content/zh/Atoms/Winner.md"
+      ],
+      "published": "2026-12-19T00:00:16+07:00",
+      "publicationOrder": 0
+    },
+    {
+      "title": "Непобедитель",
+      "paths": [
+        "content/Атомы/Непобедитель.md",
+        "content/en/Атомы/Non-Winner.md",
+        "content/th/Atoms/Non-Winner.md",
+        "content/zh/Atoms/Non-Winner.md"
+      ],
+      "published": "2026-12-19T00:00:16+07:00",
+      "publicationOrder": 1
+    },
+    {
+      "title": "Проигравший",
+      "paths": [
+        "content/Атомы/Проигравший.md",
+        "content/en/Атомы/Loser.md",
+        "content/th/Atoms/Loser.md",
+        "content/zh/Atoms/Loser.md"
+      ],
+      "published": "2026-12-19T00:00:16+07:00",
+      "publicationOrder": 2
+    },
+    {
+      "title": "Деполяризация победителя и проигравшего",
+      "paths": [
+        "content/Атомы/Деполяризация победителя и проигравшего.md",
+        "content/en/Атомы/Depolarization of the Winner and the Loser.md",
+        "content/th/Atoms/Depolarization of the Winner and the Loser.md",
+        "content/zh/Atoms/Depolarization of the Winner and the Loser.md"
+      ],
+      "published": "2026-12-19T00:00:16+07:00",
+      "publicationOrder": 3
+    },
+    {
+      "title": "Дереификация победителя",
+      "paths": [
+        "content/Атомы/Дереификация победителя.md",
+        "content/en/Атомы/Dereification of the Winner.md",
+        "content/th/Atoms/Dereification of the Winner.md",
+        "content/zh/Atoms/Dereification of the Winner.md"
+      ],
+      "published": "2026-12-19T00:00:16+07:00",
+      "publicationOrder": 4
+    },
+    {
+      "title": "Позиция победителя",
+      "paths": [
+        "content/Атомы/Позиция победителя.md",
+        "content/en/Атомы/Winner Position.md",
+        "content/th/Atoms/Winner Position.md",
+        "content/zh/Atoms/Winner Position.md"
+      ],
+      "published": "2026-12-19T00:00:16+07:00",
+      "publicationOrder": 5
+    },
+    {
+      "title": "Примат победителя",
+      "paths": [
+        "content/Атомы/Примат победителя.md",
+        "content/en/Атомы/Primacy of the Winner Position.md",
+        "content/th/Atoms/Primacy of the Winner Position.md",
+        "content/zh/Atoms/Primacy of the Winner Position.md"
+      ],
+      "published": "2026-12-19T00:00:16+07:00",
+      "publicationOrder": 6
+    },
+    {
+      "title": "Победа над собой",
+      "paths": [
+        "content/Атомы/Победа над собой.md",
+        "content/en/Атомы/Victory over Oneself.md",
+        "content/th/Atoms/Victory over Oneself.md",
+        "content/zh/Atoms/Victory over Oneself.md"
+      ],
+      "published": "2026-12-19T00:00:16+07:00",
+      "publicationOrder": 7
+    },
+    {
+      "title": "Непобедимость",
+      "paths": [
+        "content/Атомы/Непобедимость.md",
+        "content/en/Атомы/Invincibility.md",
+        "content/th/Atoms/Invincibility.md",
+        "content/zh/Atoms/Invincibility.md"
+      ],
+      "published": "2026-12-19T00:00:16+07:00",
+      "publicationOrder": 8
     }
   ]
 }
