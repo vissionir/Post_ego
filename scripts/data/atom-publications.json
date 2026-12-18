@@ -4692,6 +4692,12 @@
       ],
       "published": "2026-12-17T14:41:35+07:00",
       "publicationOrder": 0
+    },
+    {
+      "title": "Зрелая любовь",
+      "paths": ["content/Атомы/Зрелая любовь.md","content/en/Атомы/Mature Love.md","content/th/Atoms/Mature Love.md","content/zh/Atoms/Mature Love.md"],
+      "published": "2026-12-18T18:56:13+07:00",
+      "publicationOrder": 0
     }
   ]
 }

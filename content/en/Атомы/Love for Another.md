@@ -5,4 +5,4 @@ published: 2026-11-30T19:54:13+07:00
 publicationOrder: 5
 ---
 
-Love for another is [[Love|love]] directed toward another being.
+Love for another is a form of [[Mature Love|mature love]] directed toward a particular other being.
