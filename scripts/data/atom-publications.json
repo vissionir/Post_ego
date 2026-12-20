@@ -3,6 +3,39 @@
   "sourceCommit": "6a2936f68d132ba59989cc59939f5f898f4fcbbe",
   "atoms": [
     {
+      "title": "Примат присутствия",
+      "paths": [
+        "content/Атомы/Примат присутствия.md",
+        "content/en/Атомы/Primacy of Presence.md",
+        "content/th/Atoms/Primacy of Presence.md",
+        "content/zh/Atoms/Primacy of Presence.md"
+      ],
+      "published": "2026-12-20T12:28:16+07:00",
+      "publicationOrder": 0
+    },
+    {
+      "title": "Объяснение мира",
+      "paths": [
+        "content/Атомы/Объяснение мира.md",
+        "content/en/Атомы/Explanation of the World.md",
+        "content/th/Atoms/Explanation of the World.md",
+        "content/zh/Atoms/Explanation of the World.md"
+      ],
+      "published": "2026-12-20T12:28:16+07:00",
+      "publicationOrder": 1
+    },
+    {
+      "title": "Диморфизм пути воина",
+      "paths": [
+        "content/Атомы/Диморфизм пути воина.md",
+        "content/en/Атомы/Dimorphism of the Warrior Path.md",
+        "content/th/Atoms/Dimorphism of the Warrior Path.md",
+        "content/zh/Atoms/Dimorphism of the Warrior Path.md"
+      ],
+      "published": "2026-12-20T12:28:16+07:00",
+      "publicationOrder": 2
+    },
+    {
       "title": "Идеология",
       "paths": [
         "content/Атомы/Идеология.md",
