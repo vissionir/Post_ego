@@ -5,4 +5,4 @@ published: 2026-12-15T02:33:04+07:00
 publicationOrder: 64
 ---
 
-Authorial involvement is the [[Inner Decision|deliberate]] act of entering another person's [[Frame|frame]] from the [[Author position|author position]].
+Authorial involvement is the [[Intentional Action|deliberate]] act of entering another person's [[Frame|frame]] from the [[Author position|author position]].

@@ -6,4 +6,4 @@ publicationOrder: 58
 lang: zh-CN
 ---
 
-游戏化是通过[[zh/Atoms/Meta-management|元管理]][[zh/Atoms/Inner Decision|有意]]建立[[zh/Atoms/Play Frame|游戏框架]]。
+游戏化是通过[[zh/Atoms/Meta-management|元管理]][[zh/Atoms/Intentional Action|有意]]建立[[zh/Atoms/Play Frame|游戏框架]]。

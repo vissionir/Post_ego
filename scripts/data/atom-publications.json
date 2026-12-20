@@ -3,6 +3,17 @@
   "sourceCommit": "6a2936f68d132ba59989cc59939f5f898f4fcbbe",
   "atoms": [
     {
+      "title": "Намеренное действие",
+      "paths": [
+        "content/Атомы/Намеренное действие.md",
+        "content/en/Атомы/Intentional Action.md",
+        "content/th/Atoms/Intentional Action.md",
+        "content/zh/Atoms/Intentional Action.md"
+      ],
+      "published": "2026-12-20T13:50:31+07:00",
+      "publicationOrder": 0
+    },
+    {
       "title": "Примат присутствия",
       "paths": [
         "content/Атомы/Примат присутствия.md",

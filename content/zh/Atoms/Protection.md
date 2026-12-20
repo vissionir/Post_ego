@@ -6,4 +6,4 @@ publicationOrder: 58
 lang: zh-CN
 ---
 
-保护是为了预防或消除威胁而[[zh/Atoms/Inner Decision|有意]]采取的行动。
+保护是为了预防或消除威胁而[[zh/Atoms/Intentional Action|有意采取的行动]]。
