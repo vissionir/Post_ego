@@ -6,4 +6,4 @@ publicationOrder: 6
 lang: zh-CN
 ---
 
-内在观察者的去实体化是将[[zh/Atoms/Inner Observer|内在观察者]][[zh/Atoms/Dereification|识别]]为[[zh/Atoms/Mind|心智]]的建构。
+内在观察者的去实体化是将[[zh/Atoms/Inner Observer|内在观察者]][[zh/Atoms/Dereification|识别]]为[[zh/Atoms/Mind|心智]]的建构，从而停止对它的[[zh/Atoms/Identification|认同]]。
