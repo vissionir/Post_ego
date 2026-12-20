@@ -6,4 +6,4 @@ publicationOrder: 6
 lang: zh-CN
 ---
 
-胜利者立场的优先性是一项[[zh/Atoms/Presupposition|预设]]：[[zh/Atoms/Winner Position|胜利者立场]]是感知、[[zh/Atoms/Interpretation|解释]]和与[[zh/Atoms/Reality|现实]]互动的出发立场。
+胜利者立场的优先性是一项[[zh/Atoms/Presupposition|预设]]：[[zh/Atoms/Winner|胜利者]]的立场是感知、[[zh/Atoms/Interpretation|解释]]和与[[zh/Atoms/Reality|现实]]互动的出发立场。

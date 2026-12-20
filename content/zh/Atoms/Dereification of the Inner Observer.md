@@ -1,0 +1,9 @@
+---
+title: "内在观察者的去实体化"
+created: 2026-12-20T10:46:46+07:00
+published: 2026-12-20T10:46:46+07:00
+publicationOrder: 6
+lang: zh-CN
+---
+
+内在观察者的去实体化是将[[zh/Atoms/Inner Observer|内在观察者]][[zh/Atoms/Dereification|识别]]为[[zh/Atoms/Mind|心智]]的建构。

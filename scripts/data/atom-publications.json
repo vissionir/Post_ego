@@ -3,6 +3,105 @@
   "sourceCommit": "6a2936f68d132ba59989cc59939f5f898f4fcbbe",
   "atoms": [
     {
+      "title": "Идеология",
+      "paths": [
+        "content/Атомы/Идеология.md",
+        "content/en/Атомы/Ideology.md",
+        "content/th/Atoms/Ideology.md",
+        "content/zh/Atoms/Ideology.md"
+      ],
+      "published": "2026-12-20T10:46:46+07:00",
+      "publicationOrder": 0
+    },
+    {
+      "title": "Ответственность за выбор",
+      "paths": [
+        "content/Атомы/Ответственность за выбор.md",
+        "content/en/Атомы/Responsibility for Choice.md",
+        "content/th/Atoms/Responsibility for Choice.md",
+        "content/zh/Atoms/Responsibility for Choice.md"
+      ],
+      "published": "2026-12-20T10:46:46+07:00",
+      "publicationOrder": 1
+    },
+    {
+      "title": "Конечность",
+      "paths": [
+        "content/Атомы/Конечность.md",
+        "content/en/Атомы/Finitude.md",
+        "content/th/Atoms/Finitude.md",
+        "content/zh/Atoms/Finitude.md"
+      ],
+      "published": "2026-12-20T10:46:46+07:00",
+      "publicationOrder": 2
+    },
+    {
+      "title": "Принятие конечности",
+      "paths": [
+        "content/Атомы/Принятие конечности.md",
+        "content/en/Атомы/Acceptance of Finitude.md",
+        "content/th/Atoms/Acceptance of Finitude.md",
+        "content/zh/Atoms/Acceptance of Finitude.md"
+      ],
+      "published": "2026-12-20T10:46:46+07:00",
+      "publicationOrder": 3
+    },
+    {
+      "title": "Дезинтеграция",
+      "paths": [
+        "content/Атомы/Дезинтеграция.md",
+        "content/en/Атомы/Disintegration.md",
+        "content/th/Atoms/Disintegration.md",
+        "content/zh/Atoms/Disintegration.md"
+      ],
+      "published": "2026-12-20T10:46:46+07:00",
+      "publicationOrder": 4
+    },
+    {
+      "title": "Чтение мыслей",
+      "paths": [
+        "content/Атомы/Чтение мыслей.md",
+        "content/en/Атомы/Mind Reading.md",
+        "content/th/Atoms/Mind Reading.md",
+        "content/zh/Atoms/Mind Reading.md"
+      ],
+      "published": "2026-12-20T10:46:46+07:00",
+      "publicationOrder": 5
+    },
+    {
+      "title": "Дереификация внутреннего наблюдателя",
+      "paths": [
+        "content/Атомы/Дереификация внутреннего наблюдателя.md",
+        "content/en/Атомы/Dereification of the Inner Observer.md",
+        "content/th/Atoms/Dereification of the Inner Observer.md",
+        "content/zh/Atoms/Dereification of the Inner Observer.md"
+      ],
+      "published": "2026-12-20T10:46:46+07:00",
+      "publicationOrder": 6
+    },
+    {
+      "title": "Дереификация самопринуждения",
+      "paths": [
+        "content/Атомы/Дереификация самопринуждения.md",
+        "content/en/Атомы/Dereification of Self-Coercion.md",
+        "content/th/Atoms/Dereification of Self-Coercion.md",
+        "content/zh/Atoms/Dereification of Self-Coercion.md"
+      ],
+      "published": "2026-12-20T10:46:46+07:00",
+      "publicationOrder": 7
+    },
+    {
+      "title": "Парадокс самоосвобождения",
+      "paths": [
+        "content/Атомы/Парадокс самоосвобождения.md",
+        "content/en/Атомы/Paradox of Self-Liberation.md",
+        "content/th/Atoms/Paradox of Self-Liberation.md",
+        "content/zh/Atoms/Paradox of Self-Liberation.md"
+      ],
+      "published": "2026-12-20T10:46:46+07:00",
+      "publicationOrder": 8
+    },
+    {
       "title": "Токсичная продуктивность",
       "paths": [
         "content/Атомы/Токсичная продуктивность.md",
