@@ -6,4 +6,4 @@ publicationOrder: 87
 lang: zh-CN
 ---
 
-内在控制者的去实体化是指[[zh/Atoms/Dereification|辨认出]][[zh/Atoms/Inner Controller|内在控制者]]是[[zh/Atoms/Mind|心智]]的构造，是童年时[[zh/Atoms/Introjection|内摄]]父母的要求和控制方式所形成的；由此，[[zh/Atoms/Deactivation of the Inner Controller|内在控制者不再起调节作用]]。
+内在控制者的去实体化是将[[zh/Atoms/Inner Controller|内在控制者]][[zh/Atoms/Dereification|识别]]为[[zh/Atoms/Mind|心智]]的建构，从而停止对它的[[zh/Atoms/Identification|认同]]。
