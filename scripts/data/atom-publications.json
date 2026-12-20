@@ -3,6 +3,17 @@
   "sourceCommit": "6a2936f68d132ba59989cc59939f5f898f4fcbbe",
   "atoms": [
     {
+      "title": "Вынужденность",
+      "paths": [
+        "content/Атомы/Вынужденность.md",
+        "content/en/Атомы/Forcedness.md",
+        "content/th/Atoms/Forcedness.md",
+        "content/zh/Atoms/Forcedness.md"
+      ],
+      "published": "2026-12-20T22:17:34+07:00",
+      "publicationOrder": 0
+    },
+    {
       "title": "Внутренний диктатор",
       "paths": [
         "content/Атомы/Внутренний диктатор.md",
