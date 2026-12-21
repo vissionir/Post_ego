@@ -18,11 +18,17 @@ modified: 2026-05-21
 - [[Project Mission|พันธกิจของโครงการ]]
 - [[th/Manifesto|แถลงการณ์โครงการ]]
 
-**Sangha** คือชุมชนออนไลน์แบบปิดที่รวมผู้กำลังสำรวจความเป็นไปได้ของ[[th/Atoms/Liberation|การหลุดพ้น]]และผู้ที่[[th/Atoms/Post-ego|ก้าวพ้นอัตตาแล้ว]]\
-[เข้าร่วม Sangha](https://discord.gg/eZgU5JBmR)
+## Sangha
 
-**Ark** คือโครงการที่[[th/Atoms/Cooperation|รวมผู้คนเข้าด้วยกัน]]เพื่อ[[th/Atoms/Praxis|สร้างสภาพแวดล้อมใหม่]]ตามหลัก[[th/Atoms/Post-Egoism|โพสต์อีโกอิซึม]]และใช้ชีวิตร่วมกันในสภาพแวดล้อมนั้น\
-[สมัครเข้าร่วม Ark](https://docs.google.com/forms/d/e/1FAIpQLSfc8fOL4nZt2IkX5aXQUIsbocsLoJ9sBUaitEda2w_VWgPprA/viewform?usp=header)
+ชุมชนออนไลน์แบบปิดที่รวมผู้กำลังสำรวจความเป็นไปได้ของ[[th/Atoms/Liberation|การหลุดพ้น]]และผู้ที่[[th/Atoms/Post-ego|ก้าวพ้นอัตตาแล้ว]]
+
+- [เข้าร่วม Sangha](https://discord.gg/eZgU5JBmR)
+
+## Ark
+
+โครงการที่[[th/Atoms/Cooperation|รวมผู้คนเข้าด้วยกัน]]เพื่อ[[th/Atoms/Praxis|สร้างสภาพแวดล้อมใหม่]]ตามหลัก[[th/Atoms/Post-Egoism|โพสต์อีโกอิซึม]]และใช้ชีวิตร่วมกันในสภาพแวดล้อมนั้น
+
+- [สมัครเข้าร่วม Ark](https://docs.google.com/forms/d/e/1FAIpQLSfc8fOL4nZt2IkX5aXQUIsbocsLoJ9sBUaitEda2w_VWgPprA/viewform?usp=header)
 
 ## สื่อสังคมออนไลน์
 
