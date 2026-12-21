@@ -26,6 +26,8 @@ Post-Ego 是觉醒者协会的公开项目。
 
 如果另一个认同有觉知地生活、关照他人以及参与的 **[[zh/Atoms/Voluntariness|自愿性]]** 的项目，率先建立了我们所追求的、能够切实存续的社会环境，Post-Ego 完全愿意与该项目携手，共同实现我们的目标。
 
+---
+
 - [加入 Sangha](https://discord.gg/eZgU5JBmR)
 - [申请加入方舟](https://docs.google.com/forms/d/e/1FAIpQLSfc8fOL4nZt2IkX5aXQUIsbocsLoJ9sBUaitEda2w_VWgPprA/viewform?usp=header)
 - [[zh/Нейронавигатор|打开 Neuronavigator]]

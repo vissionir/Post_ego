@@ -26,6 +26,8 @@ Post-Ego คือโครงการสาธารณะของสมา�
 
 หากโครงการอื่นที่มีความมุ่งหมายร่วมกันในการใช้ชีวิตอย่างรู้ตัว เอาใจใส่ผู้คน และให้การเข้าร่วมเป็นไปโดย **[[th/Atoms/Voluntariness|ความสมัครใจ]]** สร้างสภาพแวดล้อมทางสังคมที่ดำรงอยู่ได้จริงตามที่เรามุ่งหวังก่อนเรา Post-Ego พร้อมอย่างเต็มที่ที่จะร่วมกำลังกับโครงการนั้นเพื่อบรรลุเป้าหมายร่วมกัน
 
+---
+
 - [เข้าร่วม Sangha](https://discord.gg/eZgU5JBmR)
 - [สมัครเข้าร่วม Ark](https://docs.google.com/forms/d/e/1FAIpQLSfc8fOL4nZt2IkX5aXQUIsbocsLoJ9sBUaitEda2w_VWgPprA/viewform?usp=header)
 - [[th/Нейронавигатор|เปิด Neuronavigator]]

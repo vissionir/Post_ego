@@ -26,6 +26,8 @@ The [[en/Manifesto|Post-Ego manifesto]] explains why the evolution of consciousn
 
 If another project that shares our commitment to conscious living, care for people, and **[[en/Атомы/Voluntariness|voluntary]]** participation creates the viable social environment we aspire to before we do, Post-Ego stands fully ready to join forces with that project to achieve our common goal.
 
+---
+
 - [Join Sangha](https://discord.gg/eZgU5JBmR)
 - [Apply to join the Ark](https://docs.google.com/forms/d/e/1FAIpQLSfc8fOL4nZt2IkX5aXQUIsbocsLoJ9sBUaitEda2w_VWgPprA/viewform?usp=header)
 - [[en/Нейронавигатор|Open Neuronavigator]]
