@@ -3,6 +3,17 @@
   "sourceCommit": "6a2936f68d132ba59989cc59939f5f898f4fcbbe",
   "atoms": [
     {
+      "title": "Примат изобилия",
+      "paths": [
+        "content/Атомы/Примат изобилия.md",
+        "content/en/Атомы/Primacy of Abundance.md",
+        "content/th/Atoms/Primacy of Abundance.md",
+        "content/zh/Atoms/Primacy of Abundance.md"
+      ],
+      "published": "2026-12-21T23:21:06+07:00",
+      "publicationOrder": 0
+    },
+    {
       "title": "Постэгоизм",
       "paths": [
         "content/Атомы/Постэгоизм.md",
