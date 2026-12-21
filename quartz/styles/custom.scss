@@ -452,6 +452,11 @@ body:is(
   border-radius: 0;
 }
 
+body[data-slug$="/project-mission"] article > h2:first-child {
+  font-size: clamp(1.5rem, 2.5vw, 1.75rem);
+  line-height: 1.25;
+}
+
 body:is([data-slug$="/manifesto"], [data-slug$="/project-mission"]) article > ul:last-child {
   list-style: none;
   padding-inline-start: 0;
