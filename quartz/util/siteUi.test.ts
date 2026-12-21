@@ -52,6 +52,7 @@ vm.runInNewContext(bundle.outputFiles[0].text, {
   module,
   exports: module.exports,
   require: createRequire(import.meta.url),
+  process: { env: {} },
 })
 const ui = module.exports as Record<
   "LanguageSwitcher" | "FolderContent" | "Breadcrumbs" | "Graph" | "PageTitle" | "Search",
@@ -259,6 +260,20 @@ test("serialized explorer callbacks filter, sort and label Chinese nodes without
       { slug: "zh/neuronavigator", displayName: "AI 导航" },
     ) < 0,
   )
+  const manifestoLabels = {
+    ru: "Манифест проекта",
+    en: "Project Manifesto",
+    th: "แถลงการณ์โครงการ",
+    zh: "项目宣言",
+  }
+  for (const language of languages) {
+    const manifesto = { slug: `${language}/manifesto`, displayName: "Manifesto", isFolder: false }
+    const mission = { slug: `${language}/project-mission`, displayName: "Mission", isFolder: false }
+    const other = { slug: `${language}/other`, displayName: "AAA", isFolder: false }
+    assert.equal(map(manifesto).displayName, manifestoLabels[language])
+    assert(sort(mission, manifesto) < 0)
+    assert(sort(manifesto, other) < 0)
+  }
 })
 
 test("bundled entry script stays standalone after import and symbol rewriting", () => {

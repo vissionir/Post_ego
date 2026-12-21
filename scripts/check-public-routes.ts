@@ -38,6 +38,13 @@ for (const language of languages) {
     slugs.length,
     `Sitemap alternates missing for ${language}`,
   )
+  const home = index[`${language}/index`]
+  for (const section of ["project-mission", "manifesto"]) {
+    assert(
+      home.links.includes(`${language}/${section}`),
+      `Missing homepage section ${section}: ${language}`,
+    )
+  }
 }
 assert(!/[^\x00-\x7F]/.test(sitemap), "Sitemap must use ASCII URLs")
 let redirects = 0

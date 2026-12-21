@@ -15,6 +15,7 @@ socialDescription: 关于“我”及其实际运作方式的知识库。
 - [[zh/How the research is structured|知识库的结构]]
 - [[zh/Scope of the research|研究范围]]
 - [[zh/Project Mission|项目使命]]
+- [[zh/Manifesto|项目宣言]]
 
 ---
 
