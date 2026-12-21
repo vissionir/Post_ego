@@ -69,10 +69,10 @@ ul.section-ul {
 @media all and ($mobile) {
   .page-list-toolbar {
     .page-list-count {
-      margin-block-end: 0;
+      margin-block-end: 0.35rem;
     }
 
-    .page-list-sort {
+    .page-list-sort-label {
       display: none;
     }
   }

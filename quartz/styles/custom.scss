@@ -440,7 +440,7 @@ article :where(p, ul, ol, blockquote) + :where(h2, h3) {
   }
 }
 
-body:is([data-slug="ru/manifesto"], [data-slug="ru/project-mission"]) article > ul:last-child {
+body:is([data-slug$="/manifesto"], [data-slug$="/project-mission"]) article > ul:last-child {
   list-style: none;
   padding-inline-start: 0;
 
