@@ -15,6 +15,8 @@ ul.section-ul {
 .page-list-count {
   margin: 0 0 0.7rem;
   color: var(--darkgray);
+  font-family: var(--bodyFont);
+  font-size: inherit;
 }
 
 .page-list-sort {
@@ -65,10 +67,14 @@ ul.section-ul {
 }
 
 @media all and ($mobile) {
-  .page-list-sort {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 0.35rem;
+  .page-list-toolbar {
+    .page-list-count {
+      margin-block-end: 0;
+    }
+
+    .page-list-sort {
+      display: none;
+    }
   }
 }
 
