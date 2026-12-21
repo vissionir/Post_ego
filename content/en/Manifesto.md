@@ -101,7 +101,7 @@ To this end, Post-Ego provides an open knowledge corpus with a [[en/Нейрон
 
 But understanding alone is not yet liberation. It is necessary to move from understanding to direct experience and to changing one's own life.
 
-> This is why **[Online Sangha](https://discord.gg/eZgU5JBmR)** exists — a private space for people exploring the possibility of liberation and those who have already gone beyond the ego.
+> This is why **[Sangha](https://discord.gg/eZgU5JBmR)** exists — a private online community for people exploring the possibility of liberation and those who have already gone beyond the ego.
 >
 > It is the only online platform in the world that brings together awakened people from across the globe.
 

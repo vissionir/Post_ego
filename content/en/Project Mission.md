@@ -17,7 +17,7 @@ Post-Ego is a public project of the Society of the Awakened.
 
 - **[[en/How the research is structured|The Post-Ego corpus]]** is an open source of knowledge about how the [[en/Атомы/Ego|ego]] works, the causes of [[en/Атомы/Suffering|suffering]], and the possibility of [[en/Атомы/Liberation|liberation]].
 - **[[en/Нейронавигатор|Neuronavigator]]** is a tool for exploring the corpus independently.
-- **Sangha** [[en/Атомы/Cooperation|brings together]] people who have [[en/Атомы/Post-ego|gone beyond the ego]] and those exploring the possibility of [[en/Атомы/Liberation|liberation]].
+- **Sangha** is a private online community that [[en/Атомы/Cooperation|brings together]] people who have [[en/Атомы/Post-ego|gone beyond the ego]] and those exploring the possibility of [[en/Атомы/Liberation|liberation]].
 - **The Ark** is a project to [[en/Атомы/Praxis|create a new environment]] for living together on the principles of [[en/Атомы/Post-Egoism|post-egoism]].
 
 [[en/Manifesto|Post-Ego Manifesto]]

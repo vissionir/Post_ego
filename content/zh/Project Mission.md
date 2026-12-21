@@ -17,7 +17,7 @@ Post-Ego 是觉醒者协会的公开项目。
 
 - **[[zh/How the research is structured|Post-Ego 知识库]]** 是一个开放的知识来源，涵盖[[zh/Atoms/Ego|自我]]的运作、[[zh/Atoms/Suffering|苦]]的成因和[[zh/Atoms/Liberation|解脱]]的可能性。
 - **[[zh/Нейронавигатор|AI 导航]]** 是自主探索知识库的工具。
-- **Sangha** [[zh/Atoms/Cooperation|汇聚]]了已经[[zh/Atoms/Post-ego|超越自我]]的人和正在探索[[zh/Atoms/Liberation|解脱]]可能性的人。
+- **Sangha** 是一个封闭线上社群，[[zh/Atoms/Cooperation|汇聚]]了已经[[zh/Atoms/Post-ego|超越自我]]的人和正在探索[[zh/Atoms/Liberation|解脱]]可能性的人。
 - **方舟（Ark）** 依照[[zh/Atoms/Post-Egoism|后自我主义]]原则，为共同生活[[zh/Atoms/Praxis|创造新的环境]]。
 
 [[zh/Manifesto|Post-Ego 宣言]]

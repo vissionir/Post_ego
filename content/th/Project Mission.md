@@ -17,7 +17,7 @@ Post-Ego คือโครงการสาธารณะของสมา�
 
 - **[[th/How the research is structured|คลังความรู้ Post-Ego]]** คือแหล่งความรู้แบบเปิดเกี่ยวกับการทำงานของ[[th/Atoms/Ego|อัตตา]] สาเหตุของ[[th/Atoms/Suffering|ความทุกข์]] และความเป็นไปได้ของ[[th/Atoms/Liberation|การหลุดพ้น]]
 - **[[th/Нейронавигатор|Neuronavigator]]** คือเครื่องมือสำหรับสำรวจคลังความรู้ด้วยตนเอง
-- **Sangha** คือ[[th/Atoms/Cooperation|การรวมตัว]]ของผู้ที่[[th/Atoms/Post-ego|ก้าวพ้นอัตตาแล้ว]]และผู้ที่กำลังสำรวจความเป็นไปได้ของ[[th/Atoms/Liberation|การหลุดพ้น]]
+- **Sangha** คือชุมชนออนไลน์แบบปิดที่[[th/Atoms/Cooperation|รวม]]ผู้ที่[[th/Atoms/Post-ego|ก้าวพ้นอัตตาแล้ว]]และผู้ที่กำลังสำรวจความเป็นไปได้ของ[[th/Atoms/Liberation|การหลุดพ้น]]
 - **Ark** คือโครงการ[[th/Atoms/Praxis|สร้างสภาพแวดล้อมใหม่]]ตามหลัก[[th/Atoms/Post-Egoism|โพสต์อีโกอิซึม]]เพื่อใช้ชีวิตร่วมกัน
 
 [[th/Manifesto|แถลงการณ์ Post-Ego]]
