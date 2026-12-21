@@ -311,9 +311,10 @@ html[lang="zh"] {
   }
 }
 
-// Typography tweaks
-// On mobile the gap before H2/H3 looked too large (esp. after paragraphs).
+// Единый размер основного текста для атомов и остальных страниц.
 article {
+  font-size: 1.0625rem;
+
   h2 {
     margin-block-start: 1.4rem;
     margin-block-end: 0.8rem;
@@ -346,6 +347,17 @@ article :where(p, ul, ol, blockquote) + :where(h2, h3) {
 }
 
 @media all and ($mobile) {
+  body:is(
+      [data-slug$="/manifesto"],
+      [data-slug$="/project-mission"],
+      [data-slug$="/how-the-research-is-structured"],
+      [data-slug$="/scope-of-the-research"]
+    )
+    .page > #quartz-body {
+    // Длинная проза и ссылки не должны задавать минимальную ширину колонки.
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   body[data-page-type="atom"] .page > #quartz-body {
     // Short definitions use one screen; long text can still extend the document.
     display: flex;
@@ -418,7 +430,6 @@ article :where(p, ul, ol, blockquote) + :where(h2, h3) {
 
 // Continuous mission prose. Atom links inherit the shared site styling.
 article.project-mission {
-  font-size: 1.05rem;
   line-height: 1.8;
 
   > p {
