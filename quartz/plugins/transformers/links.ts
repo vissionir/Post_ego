@@ -14,8 +14,6 @@ import { visit } from "unist-util-visit"
 import isAbsoluteUrl from "is-absolute-url"
 import { Root } from "hast"
 
-const postEgoGptUrl = "https://chatgpt.com/g/g-6a0d8be1ae548191afe51a435401e106-post-ego-gpt"
-
 interface Options {
   /** How to resolve Markdown paths */
   markdownLinkResolution: TransformOptions["strategy"]
@@ -39,6 +37,7 @@ export const CrawlLinks: QuartzTransformerPlugin<Partial<Options>> = (userOpts) 
   return {
     name: "LinkProcessing",
     htmlPlugins(ctx) {
+      const siteUrl = new URL(`https://${ctx.cfg.configuration.baseUrl ?? "localhost"}`)
       return [
         () => {
           return (tree: Root, file) => {
@@ -59,7 +58,7 @@ export const CrawlLinks: QuartzTransformerPlugin<Partial<Options>> = (userOpts) 
               ) {
                 let dest = node.properties.href as RelativeURL
                 const classes = (node.properties.className ?? []) as string[]
-                const isExternal = isAbsoluteUrl(dest, { httpOnly: false })
+                const isExternal = isAbsoluteUrl(dest, { httpOnly: false }) || dest.startsWith("//")
                 classes.push(isExternal ? "external" : "internal")
 
                 if (isExternal && opts.externalLinkIcon) {
@@ -97,18 +96,25 @@ export const CrawlLinks: QuartzTransformerPlugin<Partial<Options>> = (userOpts) 
                 node.properties.className = classes
 
                 if (isExternal && opts.openLinksInNewTab) {
-                  node.properties.target = "_blank"
-                }
-
-                if (isExternal && dest.replace(/\/$/, "") === postEgoGptUrl) {
-                  node.properties.target = "_blank"
-                  node.properties.rel = "noopener noreferrer"
+                  const destination = URL.parse(dest, siteUrl)
+                  if (
+                    destination &&
+                    (destination.protocol === "http:" || destination.protocol === "https:") &&
+                    destination.origin !== siteUrl.origin
+                  ) {
+                    node.properties.target = "_blank"
+                    const value = node.properties.rel
+                    const rel = Array.isArray(value)
+                      ? value
+                      : String(value ?? "")
+                          .split(/\s+/)
+                          .filter(Boolean)
+                    node.properties.rel = [...new Set([...rel, "noopener", "noreferrer"])]
+                  }
                 }
 
                 // don't process external links or intra-document anchors
-                const isInternal = !(
-                  isAbsoluteUrl(dest, { httpOnly: false }) || dest.startsWith("#")
-                )
+                const isInternal = !isExternal && !dest.startsWith("#")
                 if (isInternal) {
                   dest = node.properties.href = transformLink(
                     file.data.slug!,

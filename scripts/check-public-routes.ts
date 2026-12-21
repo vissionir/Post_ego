@@ -99,6 +99,17 @@ for (const slug of slugs) {
     if (target.origin === url.origin && !exists(target.pathname))
       errors.add(`Broken link: ${slug} -> ${target.pathname}`)
   }
+  for (const [anchor] of `${html}${preview}`.matchAll(/<a\s[^>]*>/g)) {
+    const href = anchor.match(/\shref="([^"]+)"/)?.[1]
+    if (!href) continue
+    const target = new URL(href.replace(/&amp;/g, "&"), url)
+    if (!["http:", "https:"].includes(target.protocol) || target.origin === url.origin) continue
+    const rel = anchor.match(/\srel="([^"]+)"/)?.[1].split(/\s+/) ?? []
+    if (!/\starget="_blank"/.test(anchor) || !rel.includes("noopener"))
+      errors.add(
+        `External link must open in a new tab without an opener: ${slug} -> ${target.href}`,
+      )
+  }
   for (const old of new Set([source, ...routeAliases(slug as FullSlug)])) {
     if (old === slug) continue
     if (process.platform === "darwin" && old.toLowerCase() === slug.toLowerCase()) continue
