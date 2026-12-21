@@ -311,6 +311,11 @@ html[lang="zh"] {
   }
 }
 
+article,
+.page-list-toolbar .page-list-count {
+  font-size: 1.03125rem;
+}
+
 article {
   h2 {
     margin-block-start: 1.4rem;
@@ -353,15 +358,6 @@ article :where(p, ul, ol, blockquote) + :where(h2, h3) {
     .page > #quartz-body {
     // Длинная проза и ссылки не должны задавать минимальную ширину колонки.
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  body:is(
-      [data-slug$="/manifesto"],
-      [data-slug$="/how-the-research-is-structured"],
-      [data-slug$="/scope-of-the-research"]
-    )
-    article {
-    font-size: 1.0625rem;
   }
 
   body[data-slug="ru/manifesto"] article > h2 {
@@ -444,7 +440,7 @@ article :where(p, ul, ol, blockquote) + :where(h2, h3) {
   }
 }
 
-body[data-slug="ru/manifesto"] article > ul:last-child {
+body:is([data-slug="ru/manifesto"], [data-slug="ru/project-mission"]) article > ul:last-child {
   list-style: none;
   padding-inline-start: 0;
 
