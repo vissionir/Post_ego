@@ -1,6 +1,6 @@
 ---
 title: Self-Coercion
-created: 2026-05-20T15:20:42+07:00
+created: 2026-04-24T20:29:48+07:00
 ---
 
-Self-coercion is a form of [[Inner Coercion|inner coercion]] in which [[The conscious|the conscious]] suppresses [[Resistance|resistance]] in order to continue action without resolving the [[Inner Conflict|inner conflict]]; it is opposite to [[Inner Freedom|inner freedom]].
+Self-coercion is a form of [[Power of the mind|power of the mind]] arising from the [[Ideal Self|Ideal Self]], in which action is initiated as an attempt to correspond to the “right version of oneself” rather than as [[Free Choice|free choice]].

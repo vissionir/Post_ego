@@ -6,4 +6,4 @@ publicationOrder: 2
 lang: zh-CN
 ---
 
-不勉强是指不存在[[zh/Atoms/Self-Coercion|自我强迫]]，也无需自我强迫。
+不勉强是指不存在[[zh/Atoms/Inner Coercion|内在强迫]]，也无需内在强迫。

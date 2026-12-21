@@ -1,7 +1,7 @@
 ---
 title: "内在强迫"
-created: 2026-04-24T20:29:48+07:00
+created: 2026-05-20T15:20:42+07:00
 lang: zh-CN
 ---
 
-内在强迫是[[zh/Atoms/Power of the mind|心智的统治]]的一种形式，源于[[zh/Atoms/Ideal Self|理想自我]]：行动作为符合“正确版本的自己”的尝试而启动，而非作为[[zh/Atoms/Free Choice|自由选择]]而启动。
+内在强迫是[[zh/Atoms/Self-Coercion|自我强迫]]的一种形式：[[zh/Atoms/The conscious|有意识层]]压制[[zh/Atoms/Resistance|抗拒]]，以便在不解决[[zh/Atoms/Inner Conflict|内在冲突]]的情况下继续行动；它与[[zh/Atoms/Inner Freedom|内在自由]]相反。

@@ -1109,12 +1109,12 @@
       "renames": []
     },
     {
-      "title": "Внутреннее принуждение",
+      "title": "Самопринуждение",
       "paths": [
-        "content/Атомы/Внутреннее принуждение.md",
-        "content/en/Атомы/Inner Coercion.md",
-        "content/th/Atoms/Inner Coercion.md",
-        "content/zh/Atoms/Inner Coercion.md"
+        "content/Атомы/Самопринуждение.md",
+        "content/en/Атомы/Self-Coercion.md",
+        "content/th/Atoms/Self-Coercion.md",
+        "content/zh/Atoms/Self-Coercion.md"
       ],
       "created": "2026-04-24T20:29:48+07:00",
       "originCommit": "0f2085851da71b337e88e89327e67d19d75ca8db",
@@ -8207,12 +8207,12 @@
       "renames": []
     },
     {
-      "title": "Самопринуждение",
+      "title": "Внутреннее принуждение",
       "paths": [
-        "content/Атомы/Самопринуждение.md",
-        "content/en/Атомы/Self-Coercion.md",
-        "content/th/Atoms/Self-Coercion.md",
-        "content/zh/Atoms/Self-Coercion.md"
+        "content/Атомы/Внутреннее принуждение.md",
+        "content/en/Атомы/Inner Coercion.md",
+        "content/th/Atoms/Inner Coercion.md",
+        "content/zh/Atoms/Inner Coercion.md"
       ],
       "created": "2026-05-20T15:20:42+07:00",
       "originCommit": "88369cd66694b168ef2824d63ed6b1f4165beedc",

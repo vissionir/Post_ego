@@ -6,4 +6,4 @@ publicationOrder: 8
 lang: zh-CN
 ---
 
-自我解脱的悖论是一个[[zh/Atoms/Maintaining Cycle|维持循环]]：主体试图通过[[zh/Atoms/Self-Coercion|自我强迫]]获得[[zh/Atoms/Inner Freedom|内在自由]]。
+自我解脱的悖论是一个[[zh/Atoms/Maintaining Cycle|维持循环]]：主体试图通过[[zh/Atoms/Inner Coercion|内在强迫]]获得[[zh/Atoms/Inner Freedom|内在自由]]。
