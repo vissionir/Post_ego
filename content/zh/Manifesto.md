@@ -127,7 +127,7 @@ socialDescription: 人类意识的演化、觉醒与新的社会环境。
 
 我们提议建立属于自己的社会制度，而不是试图改变已经形成的制度。
 
-> 为实现这一任务，我们创建了 **[方舟（Ark）](https://docs.google.com/forms/d/e/1FAIpQLSfc8fOL4nZt2IkX5aXQUIsbocsLoJ9sBUaitEda2w_VWgPprA/viewform?usp=header)**。这个项目汇聚人们，共同创造一种新的共同生活方式，使每个人的福祉成为共同的任务。
+> 为完成这一任务，我们创建了 **[方舟（Ark）](https://docs.google.com/forms/d/e/1FAIpQLSfc8fOL4nZt2IkX5aXQUIsbocsLoJ9sBUaitEda2w_VWgPprA/viewform?usp=header)**。它汇聚参与者，共同开创新的生活方式，并在依照[[zh/Atoms/Post-Egoism|后自我主义]]原则建立的环境中共同生活。在这里，每个人的福祉都是共同的责任。
 
 借助人工智能，我们已经跨越语言障碍，并获得了独立创造过去需要大量资金和组织资源才能实现的事物的能力。我们将技术进步的成果用于创造共同生活的环境，其[[zh/Atoms/Telos|终极目的]]是[[zh/Atoms/Care|关照]]每一位参与者，而非彼此竞争。
 

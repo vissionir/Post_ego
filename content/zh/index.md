@@ -17,10 +17,20 @@ socialDescription: 关于“我”及其实际运作方式的知识库。
 - [[zh/Project Mission|项目使命]]
 - [[zh/Manifesto|项目宣言]]
 
----
+## 项目
 
-如果你想了解我是谁，以及这个项目与我其他工作的关系，可以在这里查看：[https://linktr.ee/vissionir](https://linktr.ee/vissionir)。
+> **Sangha** 是一个封闭社群，汇聚了探索[[zh/Atoms/Liberation|解脱]]可能性的人和已经[[zh/Atoms/Post-ego|超越自我]]的人。
+>
+> [加入 Sangha](https://discord.gg/eZgU5JBmR)
 
-项目材料也发布在 Telegram 频道：[https://t.me/post_ego](https://t.me/post_ego)
+> **方舟（Ark）** 是一个[[zh/Atoms/Cooperation|汇聚参与者]]的项目，致力于依照[[zh/Atoms/Post-Egoism|后自我主义]]原则[[zh/Atoms/Praxis|创造新的环境]]，并在其中共同生活。
+>
+> [申请加入方舟](https://docs.google.com/forms/d/e/1FAIpQLSfc8fOL4nZt2IkX5aXQUIsbocsLoJ9sBUaitEda2w_VWgPprA/viewform?usp=header)
 
-联系、建议与合作：[postegoglobal@gmail.com](mailto:postegoglobal@gmail.com)
+## 社交媒体
+
+- Telegram — [t.me/post_ego](https://t.me/post_ego)
+- YouTube — [youtube.com/@post_ego](https://www.youtube.com/@post_ego)
+- X — [x.com/post_ego_global](https://x.com/post_ego_global)
+
+联系、建议与合作 — [postegoglobal@gmail.com](mailto:postegoglobal@gmail.com)

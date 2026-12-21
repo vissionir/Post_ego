@@ -18,10 +18,20 @@ modified: 2026-05-21
 - [[Project Mission|พันธกิจของโครงการ]]
 - [[th/Manifesto|แถลงการณ์โครงการ]]
 
----
+## โครงการ
 
-หากคุณต้องการทราบว่าผมเป็นใครและโครงการนี้เชื่อมโยงกับงานส่วนอื่นของผมอย่างไร สามารถดูได้ที่: <https://linktr.ee/vissionir>.
+> **Sangha** คือชุมชนปิดที่รวมผู้กำลังสำรวจความเป็นไปได้ของ[[th/Atoms/Liberation|การหลุดพ้น]]และผู้ที่[[th/Atoms/Post-ego|ก้าวพ้นอัตตาแล้ว]]
+>
+> [เข้าร่วม Sangha](https://discord.gg/eZgU5JBmR)
 
-การอัปเดตโครงการจะปรากฏในช่องทาง Telegram ด้วยเช่นกัน: <https://t.me/post_ego>.
+> **Ark** คือโครงการที่[[th/Atoms/Cooperation|รวมผู้คนเข้าด้วยกัน]]เพื่อ[[th/Atoms/Praxis|สร้างสภาพแวดล้อมใหม่]]ตามหลัก[[th/Atoms/Post-Egoism|โพสต์อีโกอิซึม]]และใช้ชีวิตร่วมกันในสภาพแวดล้อมนั้น
+>
+> [สมัครเข้าร่วม Ark](https://docs.google.com/forms/d/e/1FAIpQLSfc8fOL4nZt2IkX5aXQUIsbocsLoJ9sBUaitEda2w_VWgPprA/viewform?usp=header)
 
-สำหรับการติดต่อ ข้อเสนอแนะ และความร่วมมือ: [postegoglobal@gmail.com](mailto:postegoglobal@gmail.com).
+## สื่อสังคมออนไลน์
+
+- Telegram — [t.me/post_ego](https://t.me/post_ego)
+- YouTube — [youtube.com/@post_ego](https://www.youtube.com/@post_ego)
+- X — [x.com/post_ego_global](https://x.com/post_ego_global)
+
+ติดต่อ เสนอแนะ หรือร่วมงานกับเรา — [postegoglobal@gmail.com](mailto:postegoglobal@gmail.com)

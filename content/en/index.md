@@ -17,10 +17,20 @@ This site is the public knowledge corpus of the Post-Ego project. It gathers mat
 - [[Project Mission|Project Mission]]
 - [[en/Manifesto|Project Manifesto]]
 
----
+## Projects
 
-If you want to know who I am and how this project relates to the rest of my work, see: <https://linktr.ee/vissionir>.
+> **Sangha** is a private community that brings together people exploring the possibility of [[en/Атомы/Liberation|liberation]] and those who have [[en/Атомы/Post-ego|gone beyond the ego]].
+>
+> [Join Sangha](https://discord.gg/eZgU5JBmR)
 
-Project updates also appear in the Telegram channel: <https://t.me/post_ego>.
+> **The Ark** is a project that has [[en/Атомы/Cooperation|brought people together]] to [[en/Атомы/Praxis|create a new environment]] based on the principles of [[en/Атомы/Post-Egoism|post-egoism]] and live in it together.
+>
+> [Apply to join the Ark](https://docs.google.com/forms/d/e/1FAIpQLSfc8fOL4nZt2IkX5aXQUIsbocsLoJ9sBUaitEda2w_VWgPprA/viewform?usp=header)
 
-For contact, suggestions, and collaboration: [postegoglobal@gmail.com](mailto:postegoglobal@gmail.com).
+## Social media
+
+- Telegram — [t.me/post_ego](https://t.me/post_ego)
+- YouTube — [youtube.com/@post_ego](https://www.youtube.com/@post_ego)
+- X — [x.com/post_ego_global](https://x.com/post_ego_global)
+
+For enquiries, suggestions, and collaboration — [postegoglobal@gmail.com](mailto:postegoglobal@gmail.com).

@@ -17,10 +17,20 @@ socialDescription: Корпус знаний о «Я» и его реально�
 - [[Миссия проекта]]
 - [[Манифест|Манифест проекта]]
 
----
+## Проекты
 
-Если вам интересно, кто я и как этот проект связан с остальной моей работой, это можно посмотреть здесь: [https://linktr.ee/vissionir](https://linktr.ee/vissionir).
+> **Sangha** — это закрытое сообщество, объединившее людей, исследующих возможность [[Атомы/Освобождение|освобождения]], и тех, кто [[Атомы/Пост-эго|вышел за пределы эго]].
+>
+> [Присоединиться к Sangha](https://discord.gg/eZgU5JBmR)
 
-Материалы проекта также публикуются в Telegram-канале: [https://t.me/post_ego](https://t.me/post_ego)
+> **Ковчег** — проект, [[Атомы/Кооперация|объединивший людей]] для [[Атомы/Праксис|создания новой среды]] на принципах [[Атомы/Постэгоизм|постэгоизма]] и совместной жизни в ней.
+>
+> [Подать заявку в Ковчег](https://docs.google.com/forms/d/e/1FAIpQLSfc8fOL4nZt2IkX5aXQUIsbocsLoJ9sBUaitEda2w_VWgPprA/viewform?usp=header)
 
-Для связи, предложений и сотрудничества: [postegoglobal@gmail.com](mailto:postegoglobal@gmail.com)
+## Социальные сети
+
+- Telegram — [t.me/post_ego](https://t.me/post_ego)
+- YouTube — [youtube.com/@post_ego](https://www.youtube.com/@post_ego)
+- X — [x.com/post_ego_global](https://x.com/post_ego_global)
+
+Для связи, предложений и сотрудничества — [postegoglobal@gmail.com](mailto:postegoglobal@gmail.com).

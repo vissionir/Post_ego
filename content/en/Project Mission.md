@@ -4,19 +4,23 @@ socialDescription: To advance the evolution of human consciousness.
 enableToc: false
 ---
 
-## Post-Ego is a public project of the Society of the Awakened, whose mission is to advance the evolution of human consciousness.
+**To advance the evolution of human consciousness.**
 
----
+Post-Ego is a public project of the Society of the Awakened.
 
-> **Advancing the evolution of consciousness.** We help people explore how the ego works and what changes when a person stops mistaking their idea of themselves for who they are. We explain why this matters for society in the [[en/Manifesto|Post-Ego manifesto]].
+## Goals
 
-> **Developing the open corpus.** We collect and connect concepts that help people understand the causes of suffering and the possibility of liberation.
+1. **Make the experience of [[en/Атомы/Awakening|awakening]] accessible to everyone.**
+2. **Create a social environment based on the principles of [[en/Атомы/Post-Egoism|post-egoism]].**
 
-> **Building the Neuronavigator.** It helps readers start with their own questions, find related concepts in the corpus, and understand how they fit together.
+## Projects and tools
 
-> **Supporting Online Sangha.** Members can discuss their experiences, practise together, and receive support within the community.
+- **[[en/How the research is structured|The Post-Ego corpus]]** is an open source of knowledge about how the [[en/Атомы/Ego|ego]] works, the causes of [[en/Атомы/Suffering|suffering]], and the possibility of [[en/Атомы/Liberation|liberation]].
+- **[[en/Нейронавигатор|Neuronavigator]]** is a tool for exploring the corpus independently.
+- **Sangha** [[en/Атомы/Cooperation|brings together]] people who have [[en/Атомы/Post-ego|gone beyond the ego]] and those exploring the possibility of [[en/Атомы/Liberation|liberation]].
+- **The Ark** is a project to [[en/Атомы/Praxis|create a new environment]] for living together on the principles of [[en/Атомы/Post-Egoism|post-egoism]].
 
-> **Creating the Ark.** We bring together people who want to prepare a place to live together and develop a way of life centred on care for every participant.
+[[en/Manifesto|Post-Ego Manifesto]]
 
 If another project that shares our commitment to conscious living, care for people, and **[[en/Атомы/Voluntariness|voluntary]]** participation creates the viable social environment we aspire to before we do, Post-Ego stands fully ready to join forces with that project to achieve our common goal.
 
