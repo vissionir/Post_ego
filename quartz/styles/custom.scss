@@ -444,6 +444,12 @@ body:is([data-slug="ru/manifesto"], [data-slug="ru/project-mission"]) article > 
   list-style: none;
   padding-inline-start: 0;
 
+  a.internal {
+    background-color: transparent;
+    padding-inline: 0;
+    border-radius: 0;
+  }
+
   > li + li {
     margin-block-start: 0.35rem;
   }
