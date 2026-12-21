@@ -6,4 +6,4 @@ publicationOrder: 0
 lang: zh-CN
 ---
 
-向后自我主义的转变是因[[zh/Atoms/Letting Go of the Ego|放下自我]]而发生的[[zh/Atoms/Irreversible shift|不可逆转变]]：主体不再仅围绕自身的[[zh/Atoms/Well-Being|安好]]安排生活，而是转向[[zh/Atoms/Striving for the Good|为所有生命谋求福祉]]，其中也包括自己。
+向后自我主义的转变是[[zh/Atoms/Acceptance of an Idea|接受]][[zh/Atoms/Post-Egoism|后自我主义]]理念，作为自身[[zh/Atoms/Mission|使命]]的基础；在这一过程中，组织自身生活的中心从个人的[[zh/Atoms/Well-Being|安好]]转向[[zh/Atoms/Striving for the Good|为所有生命谋求福祉]]，其中也包括自己。
