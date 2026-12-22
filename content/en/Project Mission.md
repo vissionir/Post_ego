@@ -6,7 +6,7 @@ enableToc: false
 
 ## To advance the evolution of human consciousness.
 
-Post-Ego is a public nonprofit project of the Society of the Awakened.
+Post-Ego is a public project of the Society of the Awakened.
 
 **[[en/Manifesto|Manifesto of post-egoism]]**
 
@@ -18,12 +18,23 @@ Post-Ego is a public nonprofit project of the Society of the Awakened.
 
 ## Roadmap
 
-1. **Building an open corpus of knowledge.** Establishing the theoretical foundations of post-egoism and developing methodologies and tools for [[en/Атомы/Self-knowledge|self-knowledge]].
-2. **Bringing people together.** Building the international [[en/Атомы/Sangha|Sangha]] community.
-3. **Creating a new environment for living together.** Developing a [[en/Атомы/Socially Oriented System|socially oriented]] model of society and establishing the first Ark.
-4. **Scaling up.** Creating an international network of Arks by replicating the developed social model to make the new living environment accessible to everyone.
+> **1. Building an open corpus of knowledge**
+>
+> Establishing the theoretical foundations of post-egoism and developing methodologies and tools for [[en/Атомы/Self-knowledge|self-knowledge]].
 
-If another project that shares our commitment to conscious living, care for people, and **[[en/Атомы/Voluntariness|voluntary]]** participation creates the viable social environment we aspire to before we do, Post-Ego stands fully ready to join forces with that project to achieve our common goal.
+> **2. Bringing people together**
+>
+> Building the international [[en/Атомы/Sangha|Sangha]] community.
+
+> **3. Creating a new environment for living together**
+>
+> Developing a [[en/Атомы/Socially Oriented System|socially oriented]] model of society and establishing the first Ark.
+
+> **4. Scaling up**
+>
+> Creating an international network of Arks by replicating the developed social model to make the new living environment accessible to everyone.
+
+If another project that shares our commitment to conscious living, care for people, and **[[en/Атомы/Voluntariness|voluntary]]** participation creates the viable social environment we aspire to before we do, Post-Ego stands fully ready to join forces with that project to achieve our [[en/Атомы/Mission Telos|common goal]].
 
 ---
 
