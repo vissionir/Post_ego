@@ -44,6 +44,16 @@ test("the old separateness illusion and the new subject-object illusion never sh
   }
 })
 
+test("absence of the seeker replaces the old seeking dereification page", () => {
+  for (const language of languages) {
+    const target = `${language}/atoms/absence-of-the-seeker`
+    const prefix = siteLanguages[language].atomPrefix
+    assert.equal(canonicalRoute(`${prefix}Отсутствие-ищущего`), target)
+    assert.equal(canonicalRoute(`${prefix}Дереификация-поиска`), target)
+    assert.equal(canonicalRoute(`${language}/atoms/dereification-of-seeking`), target)
+  }
+})
+
 test("all languages use the same ASCII atom path", () => {
   assert.equal(
     canonicalRoute("Атомы/Непредсказуемость-мира"),

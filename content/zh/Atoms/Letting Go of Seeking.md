@@ -8,4 +8,4 @@ listOrder: 4.3
 lang: zh-CN
 ---
 
-放下寻求是由[[zh/Atoms/Dereification of Seeking|寻求的去实体化]]所产生的对必须获得自身[[zh/Atoms/True Self|真实自我]]的[[zh/Atoms/Clinging|执取]]的[[zh/Atoms/Letting Go|停止]]，由此[[zh/Atoms/Seeking Self|寻求之我]]失去其依据。
+放下寻求是对必须获得[[zh/Atoms/True Self|真实自我]]的[[zh/Atoms/Clinging|执取]]的[[zh/Atoms/Letting Go|停止]]，源于认识到[[zh/Atoms/Illusion of the Path|道路的虚幻性]]，以及[[zh/Atoms/Absence of the Seeker|寻求者]]与[[zh/Atoms/Anatta|寻求对象]]的缺席。

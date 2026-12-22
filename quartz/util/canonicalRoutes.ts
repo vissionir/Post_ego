@@ -99,6 +99,8 @@ for (const [oldName, current] of [
   ["Non-clinging", "liberation"],
   ["Прекращение-цепляний", "letting-go-of-the-mission"],
   ["Cessation-of-Clinging", "letting-go-of-the-mission"],
+  ["Дереификация-поиска", "absence-of-the-seeker"],
+  ["Dereification-of-Seeking", "absence-of-the-seeker"],
   ["Прекращение-удержания", "non-holding"],
   ["Cessation-of-Holding", "non-holding"],
   ["Иллюзия-изгнания", "fear-of-exile"],
@@ -122,6 +124,7 @@ for (const [oldName, current] of [
 
 for (const lang of languages) {
   register(`${lang}/atoms/love-for-people`, `${lang}/atoms/metta` as FullSlug)
+  register(`${lang}/atoms/dereification-of-seeking`, `${lang}/atoms/absence-of-the-seeker` as FullSlug)
   register(`${lang}/atoms/jhana`, `${lang}/atoms/four-jhanas` as FullSlug)
   register(`${lang}/atoms/suchness`, `${lang}/atoms/direct-seeing` as FullSlug)
   register(`${lang}/atoms/radical-acceptance`, `${lang}/atoms/self-acceptance` as FullSlug)
