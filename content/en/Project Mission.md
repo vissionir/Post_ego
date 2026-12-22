@@ -6,7 +6,7 @@ enableToc: false
 
 ## To advance the evolution of human consciousness.
 
-Post-Ego is a public project of the Society of the Awakened.
+Post-Ego is a public project of the international Society of the Awakened.
 
 **[[en/Manifesto|Manifesto of post-egoism]]**
 

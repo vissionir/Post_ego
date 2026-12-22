@@ -6,7 +6,7 @@ enableToc: false
 
 ## 推动人类意识的演化。
 
-Post-Ego 是觉醒者协会的公开项目。
+Post-Ego 是国际觉醒者协会的公开项目。
 
 **[[zh/Manifesto|后自我主义宣言]]**
 
