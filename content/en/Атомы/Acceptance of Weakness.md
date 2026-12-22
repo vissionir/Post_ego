@@ -7,4 +7,4 @@ listDate: 2026-12-15T02:33:04+07:00
 listOrder: 18.1
 ---
 
-Acceptance of weakness is a form of [[Self-Acceptance|self-acceptance]] in which the subject [[Recognizing a Part|recognizes]] weakness as a [[Submodal state|submodal state]] and accepts it as part of [[Selfhood|selfhood]], leading to [[Integration|integration]].
+Acceptance of weakness is a form of [[Self-Acceptance|self-acceptance]] in which the subject [[Recognizing a Part|recognizes]] weakness as a [[Submodal state|submodal state]] and accepts it as part of [[Selfhood|selfhood]], leading to its [[Integration|integration]].
