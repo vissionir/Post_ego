@@ -12,6 +12,7 @@ test("renamed meanings keep their published routes apart from the new atoms", ()
     ["Самозабота", "self-care", "Забота-о-себе", "care-for-oneself"],
     ["Трансляция-миссии", "existential-transmission", "Экзистенциальная-трансляция", "existential-expression"],
     ["Благоприятность-среды", "safety-of-the-environment", "Безопасная-среда", "safe-environment"],
+    ["Отпускание-текущей-миссии", "letting-go-of-the-mission", "Отпускание-миссии", "letting-go-of-mission"],
   ]
   for (const lang of languages) {
     const prefix = siteLanguages[lang].atomPrefix

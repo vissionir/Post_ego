@@ -588,7 +588,8 @@
   "Прекращение внутренней стаи": "Cessation of the Inner Pack",
   "Прекращение войны с собой": "Ending the War with Oneself",
   "Прекращение сопротивления": "Cessation of Resistance",
-  "Отпускание миссии": "Letting Go of the Mission",
+  "Отпускание текущей миссии": "Letting Go of the Mission",
+  "Отпускание миссии": "Letting Go of Mission",
   "Преодоление страха смерти": "Overcoming Fear of Death",
   "Пресуппозиция": "Presupposition",
   "Привязанность к пустоте": "Attachment to emptiness",
@@ -1268,5 +1269,8 @@
   "Экзистенциальный переход": "Existential Transition",
   "Биологическое существование": "Biological Existence",
   "Экзистенциальная ответственность": "Existential Responsibility",
-  "Смерть как советчик": "Death as an Adviser"
+  "Смерть как советчик": "Death as an Adviser",
+  "Ищущее Я": "Seeking Self",
+  "Дереификация поиска": "Dereification of Seeking",
+  "Отпускание поиска": "Letting Go of Seeking"
 }
