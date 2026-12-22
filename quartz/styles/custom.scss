@@ -370,28 +370,6 @@ article :where(p, ul, ol, blockquote) + :where(h2, h3) {
     }
   }
 
-  body:not([data-page-type="atom"]) .page > #quartz-body > .sidebar.right {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 0.8rem;
-
-    > .graph,
-    > .backlinks {
-      flex: none;
-      max-height: none;
-    }
-
-    > .graph > .graph-outer {
-      > .graph-preview-toolbar {
-        border-bottom: 0;
-      }
-
-      > .graph-container {
-        display: none;
-      }
-    }
-  }
-
   body[data-page-type="atom"] .page > #quartz-body {
     // Short definitions use one screen; long text can still extend the document.
     display: flex;

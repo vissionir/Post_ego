@@ -113,16 +113,11 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
       (id) => globalCleanup?.preview(id),
     )
     async function renderLocal() {
-      if (!local.clientWidth || !local.clientHeight) return
       const attempt = ++localGeneration
       localCleanup?.()
-      try {
-        const cleanup = await renderGraph(local, slug)
-        if (disposed || attempt !== localGeneration) cleanup()
-        else localCleanup = cleanup
-      } catch {
-        if (!disposed && attempt === localGeneration) local.textContent = copy.error
-      }
+      const cleanup = await renderGraph(local, slug)
+      if (disposed || attempt !== localGeneration) cleanup()
+      else localCleanup = cleanup
     }
     async function renderMode(depth: number, showPageContext = true, selected?: SimpleSlug) {
       if (!isAtomPage(origin)) {
@@ -277,7 +272,9 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     document.addEventListener("keydown", keydown)
     const theme = () => {
       if (!standalone && !modalOnly) {
-        void renderLocal()
+        void renderLocal().catch(() => {
+          local.textContent = copy.error
+        })
       }
       if (opened) {
         const config = JSON.parse(graph.dataset.cfg!)
@@ -296,10 +293,7 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     const resize = () => {
       clearTimeout(resizeTimer)
       resizeTimer = setTimeout(() => {
-        if (!standalone && !modalOnly && local.clientWidth && local.clientHeight) {
-          if (localCleanup) localCleanup.resize()
-          else void renderLocal()
-        }
+        localCleanup?.resize()
         if (opened) globalCleanup?.resize()
       }, 150)
     }
@@ -322,7 +316,9 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     })
     if (standalone) open()
     else if (!modalOnly) {
-      await renderLocal()
+      await renderLocal().catch(() => {
+        local.textContent = copy.error
+      })
     }
   }
 })
