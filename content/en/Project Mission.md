@@ -26,7 +26,7 @@ If another project that shares our commitment to conscious living, care for peop
 
 ---
 
-All revenue and funds from voluntary support are directed towards fulfilling the Post-Ego mission: sustaining and developing the project, creating Arks, and helping humanity **[[en/Атомы/Transition to Post-Egoism|transition]]** to **[[en/Атомы/Post-Egoism|post-egoism]]**.
+All revenue and funds from voluntary support are directed towards fulfilling the Post-Ego mission: creating Arks and helping humanity **[[en/Атомы/Transition to Post-Egoism|transition]]** to **[[en/Атомы/Post-Egoism|post-egoism]]**.
 
 ---
 

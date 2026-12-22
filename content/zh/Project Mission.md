@@ -26,7 +26,7 @@ Post-Ego 是觉醒者协会的公开项目。
 
 ---
 
-所有收入及自愿支持款项均用于实现 Post-Ego 的使命：维持和发展项目、创建方舟，以及推动人类 **[[zh/Atoms/Transition to Post-Egoism|迈向]]** **[[zh/Atoms/Post-Egoism|后自我主义]]**。
+所有收入及自愿支持款项均用于实现 Post-Ego 的使命：创建方舟，以及推动人类 **[[zh/Atoms/Transition to Post-Egoism|迈向]]** **[[zh/Atoms/Post-Egoism|后自我主义]]**。
 
 ---
 
