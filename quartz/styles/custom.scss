@@ -458,6 +458,11 @@ body[data-slug$="/project-mission"] article > h2:first-child {
 }
 
 body[data-slug$="/project-mission"] article {
+  > blockquote > ol {
+    list-style-position: inside;
+    padding-inline-start: 0;
+  }
+
   > p:has(+ blockquote) {
     margin-block-end: 0.25rem;
   }
