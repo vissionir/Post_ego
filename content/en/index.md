@@ -25,7 +25,7 @@ A private online community that brings together people exploring the possibility
 
 ## The Ark
 
-A project that has [[en/Атомы/Cooperation|brought people together]] to [[en/Атомы/Praxis|create a new environment]] based on the principles of [[en/Атомы/Post-Egoism|Post-Egoism]] and live in it together.
+A project that has [[en/Атомы/Cooperation|brought people together]] to [[en/Атомы/Praxis|create a new environment]] based on the principles of [[en/Атомы/Post-Egoism|post-egoism]] and live in it together.
 
 > [Apply to join the Ark](https://docs.google.com/forms/d/e/1FAIpQLSfc8fOL4nZt2IkX5aXQUIsbocsLoJ9sBUaitEda2w_VWgPprA/viewform?usp=header)
 
