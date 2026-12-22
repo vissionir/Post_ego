@@ -6,27 +6,30 @@ enableToc: false
 
 ## To advance the evolution of human consciousness.
 
-Post-Ego is a public project of the Society of the Awakened.
+Post-Ego is a public nonprofit project of the Society of the Awakened.
 
-You can read [[en/Manifesto|our manifesto]].
+**[[en/Manifesto|Manifesto of post-egoism]]**
 
-## Goals
+## Our vision
 
-1. **Make the experience of [[en/Атомы/Awakening|awakening]] accessible to everyone and support those seeking [[en/Атомы/Liberation|liberation]].**
-2. **Create a social environment based on the principles of [[en/Атомы/Post-Egoism|post-egoism]].**
+1. Make the experience of [[en/Атомы/Awakening|awakening]] accessible to everyone.
+2. Create a social environment based on the principles of [[en/Атомы/Post-Egoism|post-egoism]].
+3. Help humanity [[en/Атомы/Transition to Post-Egoism|transition]] to [[en/Атомы/Post-Egoism|post-egoism]].
 
-## Projects and tools
+## Roadmap
 
-- **The Post-Ego corpus** is an open source of knowledge about how the [[en/Атомы/Ego|ego]] works, the causes of [[en/Атомы/Suffering|suffering]], and the possibility of [[en/Атомы/Liberation|liberation]].
-- **[[en/Нейронавигатор|Neuronavigator]]** is a tool for exploring the corpus independently.
-- **Sangha** is a private online community that [[en/Атомы/Cooperation|brings together]] people who have [[en/Атомы/Post-ego|gone beyond the ego]] and those exploring the possibility of [[en/Атомы/Liberation|liberation]].
-- **The Ark** is a project to [[en/Атомы/Praxis|create a new environment]] for living together on the principles of [[en/Атомы/Post-Egoism|post-egoism]].
+1. **Building an open corpus of knowledge.** Establishing the theoretical foundations of post-egoism and developing methodologies and tools for [[en/Атомы/Self-knowledge|self-knowledge]].
+2. **Bringing people together.** Building the international [[en/Атомы/Sangha|Sangha]] community.
+3. **Creating a new environment for living together.** Developing a [[en/Атомы/Socially Oriented System|socially oriented]] model of society and establishing the first Ark.
+4. **Scaling up.** Creating an international network of Arks by replicating the developed social model to make the new living environment accessible to everyone.
 
 If another project that shares our commitment to conscious living, care for people, and **[[en/Атомы/Voluntariness|voluntary]]** participation creates the viable social environment we aspire to before we do, Post-Ego stands fully ready to join forces with that project to achieve our common goal.
 
 ---
 
-All revenue and funds from voluntary support are directed towards fulfilling the Post-Ego mission: creating Arks and helping humanity **[[en/Атомы/Transition to Post-Egoism|transition]]** to **[[en/Атомы/Post-Egoism|post-egoism]]**.
+## Funding
+
+All revenue and funds from voluntary support are directed towards creating Arks and helping humanity [[en/Атомы/Transition to Post-Egoism|transition]] to [[en/Атомы/Post-Egoism|post-egoism]].
 
 ---
 

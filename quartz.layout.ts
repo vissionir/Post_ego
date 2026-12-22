@@ -1,6 +1,7 @@
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
 import type { QuartzComponentProps } from "./quartz/components/types"
+import { isAtomPage } from "./quartz/util/pageLayout"
 
 const isGraphPage = (page: QuartzComponentProps) => page.fileData.frontmatter?.graphPage === true
 
@@ -134,7 +135,7 @@ export const defaultContentPageLayout: PageLayout = {
     }),
     Component.ConditionalRender({
       component: Component.Backlinks(),
-      condition: (page) => !isGraphPage(page),
+      condition: (page) => isAtomPage(page.fileData.slug),
     }),
   ],
 }

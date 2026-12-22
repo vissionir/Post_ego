@@ -9,6 +9,7 @@ import { isAtomPage } from "../quartz/util/pageLayout"
 const root = path.resolve("public")
 const index = JSON.parse(fs.readFileSync(path.join(root, "static/contentIndex.json"), "utf8"))
 const slugs = Object.keys(index)
+const linkedSlugs = new Set<string>(slugs.flatMap((slug) => index[slug].links))
 const previews = Object.fromEntries(
   languages.map((language) => {
     const bundle = JSON.parse(
@@ -67,6 +68,12 @@ for (const slug of slugs) {
       errors.add(`Unknown graph edge: ${slug} -> ${link}`)
   }
   const html = fs.readFileSync(path.join(root, `${slug}.html`), "utf8")
+  const hasBacklinks = /<div\b[^>]*class="[^"]*\bbacklinks\b[^"]*"/.test(html)
+  assert.equal(
+    hasBacklinks,
+    isAtomPage(slug) && linkedSlugs.has(slug),
+    `Unexpected backlink visibility: ${slug}`,
+  )
   const preview = previews[language][slug]
   assert(
     html.includes(`static/searchPreview/${language}.json?v=`),
