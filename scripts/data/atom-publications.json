@@ -3,6 +3,39 @@
   "sourceCommit": "6a2936f68d132ba59989cc59939f5f898f4fcbbe",
   "atoms": [
     {
+      "title": "Принятие слабости",
+      "paths": [
+        "content/Атомы/Принятие слабости.md",
+        "content/en/Атомы/Acceptance of Weakness.md",
+        "content/th/Atoms/Acceptance of Weakness.md",
+        "content/zh/Atoms/Acceptance of Weakness.md"
+      ],
+      "published": "2026-12-22T20:07:57+07:00",
+      "publicationOrder": 0
+    },
+    {
+      "title": "Доступность принятия себя",
+      "paths": [
+        "content/Атомы/Доступность принятия себя.md",
+        "content/en/Атомы/Availability of Self-Acceptance.md",
+        "content/th/Atoms/Availability of Self-Acceptance.md",
+        "content/zh/Atoms/Availability of Self-Acceptance.md"
+      ],
+      "published": "2026-12-22T20:07:57+07:00",
+      "publicationOrder": 1
+    },
+    {
+      "title": "Необусловленность принятия себя",
+      "paths": [
+        "content/Атомы/Необусловленность принятия себя.md",
+        "content/en/Атомы/Noncontingency of Self-Acceptance.md",
+        "content/th/Atoms/Noncontingency of Self-Acceptance.md",
+        "content/zh/Atoms/Noncontingency of Self-Acceptance.md"
+      ],
+      "published": "2026-12-22T20:07:57+07:00",
+      "publicationOrder": 2
+    },
+    {
       "title": "Ищущее Я",
       "paths": [
         "content/Атомы/Ищущее Я.md",
