@@ -12,9 +12,9 @@ Post-Ego 是觉醒者协会的公开项目。
 
 ## 我们的愿景
 
-1. 让每个人都有机会体验[[zh/Atoms/Awakening|觉醒]]。
-2. 依照[[zh/Atoms/Post-Egoism|后自我主义]]原则建立一种社会环境。
-3. 推动人类[[zh/Atoms/Transition to Post-Egoism|迈向]]后自我主义。
+> 1. 让每个人都有机会体验[[zh/Atoms/Awakening|觉醒]]。
+> 2. 依照[[zh/Atoms/Post-Egoism|后自我主义]]原则建立一种社会环境。
+> 3. 推动人类[[zh/Atoms/Transition to Post-Egoism|迈向]]后自我主义。
 
 ## 路线图
 

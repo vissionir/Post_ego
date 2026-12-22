@@ -12,9 +12,9 @@ Post-Ego is a public project of the Society of the Awakened.
 
 ## Our vision
 
-1. Make the experience of [[en/Атомы/Awakening|awakening]] accessible to everyone.
-2. Create a social environment based on the principles of [[en/Атомы/Post-Egoism|post-egoism]].
-3. Help humanity [[en/Атомы/Transition to Post-Egoism|transition]] to post-egoism.
+> 1. Make the experience of [[en/Атомы/Awakening|awakening]] accessible to everyone.
+> 2. Create a social environment based on the principles of [[en/Атомы/Post-Egoism|post-egoism]].
+> 3. Help humanity [[en/Атомы/Transition to Post-Egoism|transition]] to post-egoism.
 
 ## Roadmap
 
