@@ -260,17 +260,11 @@ test("serialized explorer callbacks filter, sort and label Chinese nodes without
       { slug: "zh/neuronavigator", displayName: "AI 导航" },
     ) < 0,
   )
-  const manifestoLabels = {
-    ru: "Манифест проекта",
-    en: "Project Manifesto",
-    th: "แถลงการณ์โครงการ",
-    zh: "项目宣言",
-  }
   for (const language of languages) {
     const manifesto = { slug: `${language}/manifesto`, displayName: "Manifesto", isFolder: false }
     const mission = { slug: `${language}/project-mission`, displayName: "Mission", isFolder: false }
     const other = { slug: `${language}/other`, displayName: "AAA", isFolder: false }
-    assert.equal(map(manifesto).displayName, manifestoLabels[language])
+    assert.equal(map(manifesto).displayName, "Manifesto")
     assert(sort(mission, manifesto) < 0)
     assert(sort(manifesto, other) < 0)
   }

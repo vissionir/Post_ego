@@ -15,7 +15,7 @@ This site is the public knowledge corpus of the Post-Ego project. It gathers mat
 - [[How the research is structured|How the corpus is structured]]
 - [[Scope of the research|Scope of the research]]
 - [[Project Mission|Project Mission]]
-- [[en/Manifesto|Project Manifesto]]
+- [[en/Manifesto|Manifesto of post-egoism]]
 
 ## Sangha
 

@@ -1,5 +1,5 @@
 ---
-title: Post-Ego 宣言
+title: 后自我主义宣言
 socialDescription: 人类意识的演化、觉醒与新的社会环境。
 ---
 

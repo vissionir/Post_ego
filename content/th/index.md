@@ -16,7 +16,7 @@ modified: 2026-05-21
 - [[How the research is structured|โครงสร้างของคลังความรู้]]
 - [[Scope of the research|ขอบเขตงานวิจัย]]
 - [[Project Mission|พันธกิจของโครงการ]]
-- [[th/Manifesto|แถลงการณ์โครงการ]]
+- [[th/Manifesto|แถลงการณ์โพสต์อีโกอิซึม]]
 
 ## Sangha
 

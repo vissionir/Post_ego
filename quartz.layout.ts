@@ -83,10 +83,6 @@ const explorerMap = (node: any) => {
   if (node.slug === "th/atoms/index" && node.isFolder) node.displayName = "อะตอม"
   if (node.slug === "zh/atoms/index" && node.isFolder) node.displayName = "概念原子"
   if (node.slug === "zh/neuronavigator") node.displayName = "AI 导航"
-  if (node.slug === "ru/manifesto") node.displayName = "Манифест проекта"
-  if (node.slug === "en/manifesto") node.displayName = "Project Manifesto"
-  if (node.slug === "th/manifesto") node.displayName = "แถลงการณ์โครงการ"
-  if (node.slug === "zh/manifesto") node.displayName = "项目宣言"
   return node
 }
 

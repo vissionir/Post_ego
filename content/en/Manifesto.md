@@ -1,5 +1,5 @@
 ---
-title: Post-Ego Manifesto
+title: Manifesto of post-egoism
 socialDescription: The evolution of human consciousness, awakening, and a new social environment.
 ---
 
