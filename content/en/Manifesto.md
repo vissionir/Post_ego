@@ -91,10 +91,6 @@ Direct experience of the present moment opens up — what different traditions h
 
 Making this experience accessible to every person is the **first task** of Post-Ego.
 
-We invite people to explore the possibility of such a transition for themselves, with the aim of going beyond the need to hold on to any single model of themselves, rather than acquiring a new, [[en/Атомы/Spiritual ego|spiritual ego]].
-
-But understanding alone is not yet liberation. It is necessary to move from understanding to direct experience and to changing one's own life.
-
 > This is why **[Sangha](https://discord.gg/eZgU5JBmR)** exists — a private online community that brings together people exploring the possibility of liberation and those who have already gone beyond the ego.
 >
 > It is the only online platform in the world that has brought together awakened people from across the globe and allows people to explore the possibility of liberation through direct interaction with those who already have such experience.
@@ -103,9 +99,13 @@ A place where you can find your people, even if you have felt that there was no 
 
 [[en/Атомы/Sangha|Sangha]] is a lighthouse from which a lifebuoy has been thrown. [[en/Атомы/Self-Salvation|The lighthouse does not move towards you.]]
 
-For independent exploration, Post-Ego provides an open knowledge corpus with a [[en/Нейронавигатор|neural interface]] that helps users understand how the ego works, the causes of [[en/Атомы/Suffering|suffering]], and the possibility of [[en/Атомы/Liberation|liberation]]. This is a shared open resource that both people and artificial intelligence systems can consult.
+We invite people to explore the possibility of such a transition for themselves, with the aim of going beyond the need to hold on to any single model of themselves, rather than acquiring a new, [[en/Атомы/Spiritual ego|spiritual ego]].
+
+To this end, Post-Ego provides an open knowledge corpus with a [[en/Нейронавигатор|neural interface]] that helps users understand how the ego works, the causes of [[en/Атомы/Suffering|suffering]], and the possibility of [[en/Атомы/Liberation|liberation]]. This is a shared open resource that both people and artificial intelligence systems can consult.
 
 “Don't believe — understand” is the principle we encourage readers to adopt when approaching these materials.
+
+But understanding alone is not yet liberation. It is necessary to move from understanding to direct experience and to changing one's own life.
 
 ## Why is personal liberation insufficient?
 
