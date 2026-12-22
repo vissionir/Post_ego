@@ -119,13 +119,13 @@ There is ever less reason to wait for someone else to build the future we want. 
 
 If we begin from the premise that all people [[en/Атомы/Striving for the Good|strive for the good]], joining forces becomes the most rational way of attaining it. We have long known how to unite to gain an advantage over others. What, then, prevents us from moving beyond the pursuit of well-being for ourselves alone towards well-being for all, including ourselves?
 
-The ego is the sole obstacle to such cooperation. Creating an environment that acts for the good of everyone requires a [[en/Атомы/Transition to Post-Egoism|transition to post-egoism]].
+The ego is the sole obstacle to such cooperation. Creating an environment that acts for the good of everyone requires a [[en/Атомы/Transition to Post-Egoism|transition to Post-Egoism]].
 
 Creating such an environment is the **second task** of Post-Ego.
 
 We propose forming our own social institutions instead of trying to change those already established.
 
-> The **[Ark](https://docs.google.com/forms/d/e/1FAIpQLSfc8fOL4nZt2IkX5aXQUIsbocsLoJ9sBUaitEda2w_VWgPprA/viewform?usp=header)** was created to undertake this task. It has brought people together to develop a new way of life and live together in an environment grounded in the principles of [[en/Атомы/Post-Egoism|post-egoism]], where everyone's well-being becomes a shared responsibility.
+> The **[Ark](https://docs.google.com/forms/d/e/1FAIpQLSfc8fOL4nZt2IkX5aXQUIsbocsLoJ9sBUaitEda2w_VWgPprA/viewform?usp=header)** was created to undertake this task. It has brought people together to develop a new way of life and live together in an environment grounded in the principles of [[en/Атомы/Post-Egoism|Post-Egoism]], where everyone's well-being becomes a shared responsibility.
 
 Thanks to artificial intelligence, we have already overcome language barriers and gained the ability to create independently what once required substantial financial and organisational resources. We use the achievements of technological progress to create a shared living environment whose [[en/Атомы/Telos|telos]] is [[en/Атомы/Care|care]] for each of its participants, rather than to compete against one another.
 
