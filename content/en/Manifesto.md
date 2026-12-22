@@ -71,7 +71,7 @@ Humanity is behaving as though it would rather die a natural death than undergo 
 
 But what underlies this endless thirst for possession, power, and superiority? Why, no matter how much a person acquires or achieves, does it again prove insufficient?
 
-At the root of this drive lies the [[en/Атомы/Ego|ego]].
+**At the root of this drive lies the [[en/Атомы/Ego|ego]].**
 
 The problem is not that people seek well-being. The problem is that each person places their own [[en/Атомы/Well-Being|well-being]] above the well-being of the whole.
 
@@ -101,7 +101,7 @@ A place where you can find your people, even if you have felt that there was no 
 
 We also invite people to explore the possibility of such a transition for themselves, with the aim of going beyond the need to hold on to any single model of themselves, rather than acquiring a new, [[en/Атомы/Spiritual ego|spiritual ego]].
 
-To this end, Post-Ego provides an open knowledge corpus with a [[en/Нейронавигатор|neural interface]] that helps users understand how the ego works, the causes of [[en/Атомы/Suffering|suffering]], and the possibility of [[en/Атомы/Liberation|liberation]]. This is a shared open resource that both people and artificial intelligence systems can consult.
+> To this end, Post-Ego provides an **open knowledge corpus** with a [[en/Нейронавигатор|neural interface]] that helps users understand how the ego works, the causes of [[en/Атомы/Suffering|suffering]], and the possibility of [[en/Атомы/Liberation|liberation]]. This is a shared open resource that both people and artificial intelligence systems can consult.
 
 “Don't believe — understand” is the principle we encourage readers to adopt when approaching these materials.
 

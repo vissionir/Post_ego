@@ -24,6 +24,8 @@ The [[en/Manifesto|Post-Ego manifesto]] explains why the evolution of consciousn
 - **Sangha** is a private online community that [[en/Атомы/Cooperation|brings together]] people who have [[en/Атомы/Post-ego|gone beyond the ego]] and those exploring the possibility of [[en/Атомы/Liberation|liberation]].
 - **The Ark** is a project to [[en/Атомы/Praxis|create a new environment]] for living together on the principles of [[en/Атомы/Post-Egoism|post-egoism]].
 
+All funds received by Post-Ego are directed towards fulfilling its mission — sustaining and developing the project and building Arks. The founder receives no personal profit from these funds.
+
 If another project that shares our commitment to conscious living, care for people, and **[[en/Атомы/Voluntariness|voluntary]]** participation creates the viable social environment we aspire to before we do, Post-Ego stands fully ready to join forces with that project to achieve our common goal.
 
 ---
