@@ -97,7 +97,7 @@ Making this experience accessible to every person is the **first task** of Post-
 
 A place where you can find your people, even if you have felt that there was no one like you around. Why is it so important to be among your own? Because your familiar environment gradually draws you back into your old way of existence without you even noticing.
 
-**[[en/Атомы/Sangha|Sangha]] is a lighthouse from which a lifebuoy has been thrown. But [[en/Атомы/Self-Salvation|you have to swim on your own]]. The lighthouse does not move towards you.**
+[[en/Атомы/Sangha|Sangha]] is a lighthouse from which a lifebuoy has been thrown. But [[en/Атомы/Self-Salvation|you have to swim on your own]]. The lighthouse does not move towards you.
 
 We invite people to explore the possibility of such a transition for themselves, with the aim of going beyond the need to hold on to any single model of themselves, rather than acquiring a new, [[en/Атомы/Spiritual ego|spiritual ego]].
 
