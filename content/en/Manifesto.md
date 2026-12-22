@@ -99,13 +99,13 @@ A place where you can find your people, even if you have felt that there was no 
 
 [[en/Атомы/Sangha|Sangha]] is a lighthouse from which a lifebuoy has been thrown. But [[en/Атомы/Self-Salvation|you have to swim on your own]]. The lighthouse does not move towards you.
 
-We invite people to explore the possibility of such a transition for themselves, with the aim of going beyond the need to hold on to any single model of themselves, rather than acquiring a new, [[en/Атомы/Spiritual ego|spiritual ego]].
+We also invite people to explore the possibility of such a transition for themselves, with the aim of going beyond the need to hold on to any single model of themselves, rather than acquiring a new, [[en/Атомы/Spiritual ego|spiritual ego]].
 
 To this end, Post-Ego provides an open knowledge corpus with a [[en/Нейронавигатор|neural interface]] that helps users understand how the ego works, the causes of [[en/Атомы/Suffering|suffering]], and the possibility of [[en/Атомы/Liberation|liberation]]. This is a shared open resource that both people and artificial intelligence systems can consult.
 
 “Don't believe — understand” is the principle we encourage readers to adopt when approaching these materials.
 
-But understanding alone is not yet liberation. It is necessary to move from understanding to direct experience and to changing one's own life.
+But [[en/Атомы/Declarative Knowledge|understanding]] alone is not yet liberation. It is necessary to [[en/Атомы/Ontological Shift|move from understanding to direct experience]] and to changing one's own life.
 
 ## Why is personal liberation insufficient?
 
