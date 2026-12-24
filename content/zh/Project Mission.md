@@ -44,6 +44,6 @@ Post-Ego 是国际觉醒者协会的公开项目。
 
 ---
 
-- [加入 Sangha](https://discord.gg/eZgU5JBmR)
-- [申请加入方舟](https://docs.google.com/forms/d/e/1FAIpQLSfc8fOL4nZt2IkX5aXQUIsbocsLoJ9sBUaitEda2w_VWgPprA/viewform?usp=header)
+- 加入 Sangha
+- 申请加入方舟
 - [[zh/Нейронавигатор|打开 Neuronavigator]]

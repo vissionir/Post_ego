@@ -22,13 +22,13 @@ modified: 2026-05-21
 
 ชุมชนออนไลน์แบบปิดที่รวมผู้กำลังสำรวจความเป็นไปได้ของ[[th/Atoms/Liberation|การหลุดพ้น]]และผู้ที่[[th/Atoms/Post-ego|ก้าวพ้นอัตตาแล้ว]]
 
-> [เข้าร่วม Sangha](https://discord.gg/eZgU5JBmR)
+> เข้าร่วม Sangha
 
 ## Ark
 
 โครงการที่[[th/Atoms/Cooperation|รวมผู้คนเข้าด้วยกัน]]เพื่อ[[th/Atoms/Praxis|สร้างสภาพแวดล้อมใหม่]]ตามหลัก[[th/Atoms/Post-Egoism|โพสต์อีโกอิซึม]]และใช้ชีวิตร่วมกันในสภาพแวดล้อมนั้น
 
-> [สมัครเข้าร่วม Ark](https://docs.google.com/forms/d/e/1FAIpQLSfc8fOL4nZt2IkX5aXQUIsbocsLoJ9sBUaitEda2w_VWgPprA/viewform?usp=header)
+> สมัครเข้าร่วม Ark
 
 ## สื่อสังคมออนไลน์
 

@@ -91,7 +91,7 @@ Direct experience of the present moment opens up — what different traditions h
 
 Making this experience accessible to every person is the **first task** of Post-Ego.
 
-> This is why **[Sangha](https://discord.gg/eZgU5JBmR)** exists — a private online community that brings together people exploring the possibility of liberation and those who have already gone beyond the ego.
+> This is why **Sangha** exists — a private online community that brings together people exploring the possibility of liberation and those who have already gone beyond the ego.
 >
 > It is the only online platform in the world that has brought together awakened people from across the globe and allows people to explore the possibility of liberation through direct interaction with those who already have such experience.
 
@@ -125,7 +125,7 @@ Creating such an environment is the **second task** of Post-Ego.
 
 We propose forming our own social institutions instead of trying to change those already established.
 
-> The **[Ark](https://docs.google.com/forms/d/e/1FAIpQLSfc8fOL4nZt2IkX5aXQUIsbocsLoJ9sBUaitEda2w_VWgPprA/viewform?usp=header)** was created to undertake this task. It has brought people together to develop a new way of life and live together in an environment grounded in the principles of [[en/Атомы/Post-Egoism|post-egoism]], where everyone's well-being becomes a shared responsibility.
+> The **Ark** was created to undertake this task. It has brought people together to develop a new way of life and live together in an environment grounded in the principles of [[en/Атомы/Post-Egoism|post-egoism]], where everyone's well-being becomes a shared responsibility.
 
 Thanks to artificial intelligence, we have already overcome language barriers and gained the ability to create independently what once required substantial financial and organisational resources. We use the achievements of technological progress to create a shared living environment whose [[en/Атомы/Telos|telos]] is [[en/Атомы/Care|care]] for each of its participants, rather than to compete against one another.
 
@@ -135,6 +135,6 @@ Humanity has learned to transform the world around it.
 
 ---
 
-- [Join Sangha](https://discord.gg/eZgU5JBmR)
-- [Apply to join the Ark](https://docs.google.com/forms/d/e/1FAIpQLSfc8fOL4nZt2IkX5aXQUIsbocsLoJ9sBUaitEda2w_VWgPprA/viewform?usp=header)
+- Join Sangha
+- Apply to join the Ark
 - [[en/Нейронавигатор|Open Neuronavigator]]

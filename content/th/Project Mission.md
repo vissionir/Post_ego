@@ -44,6 +44,6 @@ Post-Ego คือโครงการสาธารณะของสมา�
 
 ---
 
-- [เข้าร่วม Sangha](https://discord.gg/eZgU5JBmR)
-- [สมัครเข้าร่วม Ark](https://docs.google.com/forms/d/e/1FAIpQLSfc8fOL4nZt2IkX5aXQUIsbocsLoJ9sBUaitEda2w_VWgPprA/viewform?usp=header)
+- เข้าร่วม Sangha
+- สมัครเข้าร่วม Ark
 - [[th/Нейронавигатор|เปิด Neuronavigator]]

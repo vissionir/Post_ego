@@ -91,7 +91,7 @@ socialDescription: 人类意识的演化、觉醒与新的社会环境。
 
 让每个人都有机会获得这种体验，是 Post-Ego 的**第一项任务**。
 
-> 为此，我们建立了 **[Sangha](https://discord.gg/eZgU5JBmR)**，一个汇聚正在探索解脱可能性的人与已经超越自我的人的封闭线上社群。
+> 为此，我们建立了 **Sangha**，一个汇聚正在探索解脱可能性的人与已经超越自我的人的封闭线上社群。
 >
 > 这是世界上唯一一个已经汇聚了全球觉醒者的在线平台，使人们能够通过与已经拥有这类体验的人直接互动，探索解脱的可能性。
 
@@ -125,7 +125,7 @@ socialDescription: 人类意识的演化、觉醒与新的社会环境。
 
 我们提议建立属于自己的社会制度，而不是试图改变已经形成的制度。
 
-> 为完成这一任务，我们创建了 **[方舟（Ark）](https://docs.google.com/forms/d/e/1FAIpQLSfc8fOL4nZt2IkX5aXQUIsbocsLoJ9sBUaitEda2w_VWgPprA/viewform?usp=header)**。它已汇聚参与者，共同开创新的生活方式，并在依照[[zh/Atoms/Post-Egoism|后自我主义]]原则建立的环境中共同生活。在这里，每个人的福祉都是共同的责任。
+> 为完成这一任务，我们创建了 **方舟（Ark）**。它已汇聚参与者，共同开创新的生活方式，并在依照[[zh/Atoms/Post-Egoism|后自我主义]]原则建立的环境中共同生活。在这里，每个人的福祉都是共同的责任。
 
 借助人工智能，我们已经跨越语言障碍，并获得了独立创造过去需要大量资金和组织资源才能实现的事物的能力。我们将技术进步的成果用于创造共同生活的环境，其[[zh/Atoms/Telos|终极目的]]是[[zh/Atoms/Care|关照]]每一位参与者，而非彼此竞争。
 
@@ -135,6 +135,6 @@ socialDescription: 人类意识的演化、觉醒与新的社会环境。
 
 ---
 
-- [加入 Sangha](https://discord.gg/eZgU5JBmR)
-- [申请加入方舟](https://docs.google.com/forms/d/e/1FAIpQLSfc8fOL4nZt2IkX5aXQUIsbocsLoJ9sBUaitEda2w_VWgPprA/viewform?usp=header)
+- 加入 Sangha
+- 申请加入方舟
 - [[zh/Нейронавигатор|打开 Neuronavigator]]

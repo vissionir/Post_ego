@@ -44,6 +44,6 @@ All revenue and funds from voluntary support are directed towards creating Arks 
 
 ---
 
-- [Join Sangha](https://discord.gg/eZgU5JBmR)
-- [Apply to join the Ark](https://docs.google.com/forms/d/e/1FAIpQLSfc8fOL4nZt2IkX5aXQUIsbocsLoJ9sBUaitEda2w_VWgPprA/viewform?usp=header)
+- Join Sangha
+- Apply to join the Ark
 - [[en/Нейронавигатор|Open Neuronavigator]]
