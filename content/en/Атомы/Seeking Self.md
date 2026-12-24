@@ -7,4 +7,4 @@ listDate: 2026-12-19T00:00:16+07:00
 listOrder: 4.1
 ---
 
-The seeking self is a form of [[Self-Model|self-model]] in which the subject experiences themselves as someone who has yet to attain the [[True Self|true self]].
+The seeking self is a form of [[Self-Model|self-model]] in which the subject [[Letting Go of Seeking|mistakenly]] experiences themselves as someone who has yet to attain the [[True Self|true self]].

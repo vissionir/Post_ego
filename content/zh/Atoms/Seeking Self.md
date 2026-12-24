@@ -8,4 +8,4 @@ listOrder: 4.1
 lang: zh-CN
 ---
 
-寻求之我是一种[[zh/Atoms/Self-Model|自我模型]]，在其中，主体将自己体验为一个尚需获得[[zh/Atoms/True Self|真实自我]]的人。
+寻求之我是一种[[zh/Atoms/Self-Model|自我模型]]，在其中，主体[[zh/Atoms/Letting Go of Seeking|错误地]]将自己体验为一个尚需获得[[zh/Atoms/True Self|真实自我]]的人。
