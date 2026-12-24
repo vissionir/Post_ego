@@ -102,6 +102,17 @@
       "publicationOrder": 0
     },
     {
+      "title": "Парадокс желания",
+      "paths": [
+        "content/Атомы/Парадокс желания.md",
+        "content/en/Атомы/Paradox of Desire.md",
+        "content/th/Atoms/Paradox of Desire.md",
+        "content/zh/Atoms/Paradox of Desire.md"
+      ],
+      "published": "2026-12-21T17:32:03+07:00",
+      "publicationOrder": 0
+    },
+    {
       "title": "Мелочный тиран",
       "paths": [
         "content/Атомы/Мелочный тиран.md",
