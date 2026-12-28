@@ -35,4 +35,7 @@ socialDescription: 关于“我”及其实际运作方式的知识库。
 - YouTube — [youtube.com/@post_ego](https://www.youtube.com/@post_ego)
 - X — [x.com/post_ego_global](https://x.com/post_ego_global)
 
-联系、建议与合作 — [postegoglobal@gmail.com](mailto:postegoglobal@gmail.com)
+联系、建议与合作:
+
+- Telegram — [@post_ego_bot](https://t.me/post_ego_bot)
+- Email — [postegoglobal@gmail.com](mailto:postegoglobal@gmail.com)

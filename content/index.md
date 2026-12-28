@@ -35,4 +35,7 @@ socialDescription: Корпус знаний о «Я» и его реально�
 - YouTube — [youtube.com/@post_ego](https://www.youtube.com/@post_ego)
 - X — [x.com/post_ego_global](https://x.com/post_ego_global)
 
-Для связи, предложений и сотрудничества — [postegoglobal@gmail.com](mailto:postegoglobal@gmail.com).
+Для связи, предложений и сотрудничества:
+
+- Telegram — [@post_ego_bot](https://t.me/post_ego_bot)
+- Email — [postegoglobal@gmail.com](mailto:postegoglobal@gmail.com)

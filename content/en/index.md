@@ -35,4 +35,7 @@ A project that has [[en/Атомы/Cooperation|brought people together]] to [[en
 - YouTube — [youtube.com/@post_ego](https://www.youtube.com/@post_ego)
 - X — [x.com/post_ego_global](https://x.com/post_ego_global)
 
-For enquiries, suggestions, and collaboration — [postegoglobal@gmail.com](mailto:postegoglobal@gmail.com).
+For enquiries, suggestions, and collaboration:
+
+- Telegram — [@post_ego_bot](https://t.me/post_ego_bot)
+- Email — [postegoglobal@gmail.com](mailto:postegoglobal@gmail.com)

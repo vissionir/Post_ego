@@ -36,4 +36,7 @@ modified: 2026-05-21
 - YouTube — [youtube.com/@post_ego](https://www.youtube.com/@post_ego)
 - X — [x.com/post_ego_global](https://x.com/post_ego_global)
 
-ติดต่อ เสนอแนะ หรือร่วมงานกับเรา — [postegoglobal@gmail.com](mailto:postegoglobal@gmail.com)
+ติดต่อ เสนอแนะ หรือร่วมงานกับเรา:
+
+- Telegram — [@post_ego_bot](https://t.me/post_ego_bot)
+- Email — [postegoglobal@gmail.com](mailto:postegoglobal@gmail.com)
