@@ -3,6 +3,17 @@
   "sourceCommit": "6a2936f68d132ba59989cc59939f5f898f4fcbbe",
   "atoms": [
     {
+      "title": "Спокойствие мира",
+      "paths": [
+        "content/Атомы/Спокойствие мира.md",
+        "content/en/Атомы/Calmness of the World.md",
+        "content/th/Atoms/Calmness of the World.md",
+        "content/zh/Atoms/Calmness of the World.md"
+      ],
+      "published": "2026-12-29T22:35:38+07:00",
+      "publicationOrder": 0
+    },
+    {
       "title": "Принятие слабости",
       "paths": [
         "content/Атомы/Принятие слабости.md",
