@@ -135,6 +135,6 @@ socialDescription: 人类意识的演化、觉醒与新的社会环境。
 
 ---
 
-- 加入 Sangha
-- 申请加入方舟
+- [加入 Sangha](https://t.me/post_ego_bot)
+- [申请加入方舟](https://t.me/post_ego_bot)
 - [[zh/Нейронавигатор|打开 Neuronavigator]]

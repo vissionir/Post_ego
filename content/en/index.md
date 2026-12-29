@@ -21,13 +21,13 @@ This site is the public knowledge corpus of the Post-Ego project. It gathers mat
 
 A private online community that brings together people exploring the possibility of [[en/Атомы/Liberation|liberation]] and those who have [[en/Атомы/Post-ego|gone beyond the ego]].
 
-> Join Sangha
+> [Join Sangha](https://t.me/post_ego_bot)
 
 ## The Ark
 
 A project that has [[en/Атомы/Cooperation|brought people together]] to [[en/Атомы/Praxis|create a new environment]] based on the principles of [[en/Атомы/Post-Egoism|post-egoism]] and live in it together.
 
-> Apply to join the Ark
+> [Apply to join the Ark](https://t.me/post_ego_bot)
 
 ## Social media
 

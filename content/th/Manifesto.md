@@ -135,6 +135,6 @@ socialDescription: วิวัฒนาการของจิตสำนึ�
 
 ---
 
-- เข้าร่วม Sangha
-- สมัครเข้าร่วม Ark
+- [เข้าร่วม Sangha](https://t.me/post_ego_bot)
+- [สมัครเข้าร่วม Ark](https://t.me/post_ego_bot)
 - [[th/Нейронавигатор|เปิด Neuronavigator]]

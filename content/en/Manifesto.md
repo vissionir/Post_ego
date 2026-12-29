@@ -135,6 +135,6 @@ Humanity has learned to transform the world around it.
 
 ---
 
-- Join Sangha
-- Apply to join the Ark
+- [Join Sangha](https://t.me/post_ego_bot)
+- [Apply to join the Ark](https://t.me/post_ego_bot)
 - [[en/Нейронавигатор|Open Neuronavigator]]

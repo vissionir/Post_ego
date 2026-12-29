@@ -21,13 +21,13 @@ socialDescription: 关于“我”及其实际运作方式的知识库。
 
 封闭线上社群，汇聚了探索[[zh/Atoms/Liberation|解脱]]可能性的人和已经[[zh/Atoms/Post-ego|超越自我]]的人。
 
-> 加入 Sangha
+> [加入 Sangha](https://t.me/post_ego_bot)
 
 ## 方舟（Ark）
 
 [[zh/Atoms/Cooperation|汇聚参与者]]的项目，致力于依照[[zh/Atoms/Post-Egoism|后自我主义]]原则[[zh/Atoms/Praxis|创造新的环境]]，并在其中共同生活。
 
-> 申请加入方舟
+> [申请加入方舟](https://t.me/post_ego_bot)
 
 ## 社交媒体
 
