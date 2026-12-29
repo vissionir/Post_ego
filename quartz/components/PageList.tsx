@@ -98,28 +98,24 @@ export const PageList: QuartzComponent = ({ cfg, fileData, allFiles, limit, sort
           ?.split("/")
           .at(-1)
           ?.replace(/\.[^.]+$/, "")
-        // Editorial list placement is independent of the displayed publication date.
         const listDate =
           typeof page.frontmatter?.listDate === "string"
             ? globalThis.Date.parse(page.frontmatter.listDate)
             : NaN
+        const date = Number.isFinite(listDate) ? new globalThis.Date(listDate) : getDate(cfg, page)
 
         return (
           <li
             class="section-li"
             data-page-title={title ?? ""}
-            data-page-date={
-              Number.isFinite(listDate) ? listDate : (getDate(cfg, page)?.getTime() ?? 0)
-            }
+            data-page-date={date?.getTime() ?? 0}
             data-page-release-rank={releaseRanks.get(filename ?? "") ?? -1}
             data-page-publication-order={
               page.frontmatter?.listOrder ?? page.frontmatter?.publicationOrder
             }
           >
             <div class="section">
-              <p class="meta">
-                {page.dates && <Date date={getDate(cfg, page)!} locale={locale} />}
-              </p>
+              <p class="meta">{date && <Date date={date} locale={locale} />}</p>
               <div class="desc">
                 <h3>
                   <a href={resolveRelative(fileData.slug!, page.slug!)} class="internal">
