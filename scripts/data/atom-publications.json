@@ -3,6 +3,28 @@
   "sourceCommit": "6a2936f68d132ba59989cc59939f5f898f4fcbbe",
   "atoms": [
     {
+      "title": "Отождествление с состояниями",
+      "paths": [
+        "content/Атомы/Отождествление с состояниями.md",
+        "content/en/Атомы/Identification with States.md",
+        "content/th/Atoms/Identification with States.md",
+        "content/zh/Atoms/Identification with States.md"
+      ],
+      "published": "2026-12-31T11:09:09+07:00",
+      "publicationOrder": 0
+    },
+    {
+      "title": "Деидентификация состояний",
+      "paths": [
+        "content/Атомы/Деидентификация состояний.md",
+        "content/en/Атомы/Deidentification from States.md",
+        "content/th/Atoms/Deidentification from States.md",
+        "content/zh/Atoms/Deidentification from States.md"
+      ],
+      "published": "2026-12-31T11:09:09+07:00",
+      "publicationOrder": 1
+    },
+    {
       "title": "Иметь тело",
       "paths": [
         "content/Атомы/Иметь тело.md",
