@@ -31,11 +31,11 @@ socialDescription: Корпус знаний о «Я» и его реально�
 
 ## Социальные сети
 
-- Telegram — [t.me/post_ego](https://t.me/post_ego)
-- YouTube — [youtube.com/@post_ego](https://www.youtube.com/@post_ego)
-- X — [x.com/post_ego_global](https://x.com/post_ego_global)
+- **Telegram** — [**t.me/post_ego**](https://t.me/post_ego)
+- **YouTube** — [**youtube.com/@post_ego**](https://www.youtube.com/@post_ego)
+- **X** — [**x.com/post_ego_global**](https://x.com/post_ego_global)
 
 Для связи, предложений и сотрудничества:
 
 - **Post-Ego AI** — [**@post_ego_bot**](https://t.me/post_ego_bot)
-- Email — [postegoglobal@gmail.com](mailto:postegoglobal@gmail.com)
+- **Email** — [**postegoglobal@gmail.com**](mailto:postegoglobal@gmail.com)

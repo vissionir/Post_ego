@@ -31,11 +31,11 @@ socialDescription: 关于“我”及其实际运作方式的知识库。
 
 ## 社交媒体
 
-- Telegram — [t.me/post_ego](https://t.me/post_ego)
-- YouTube — [youtube.com/@post_ego](https://www.youtube.com/@post_ego)
-- X — [x.com/post_ego_global](https://x.com/post_ego_global)
+- **Telegram** — [**t.me/post_ego**](https://t.me/post_ego)
+- **YouTube** — [**youtube.com/@post_ego**](https://www.youtube.com/@post_ego)
+- **X** — [**x.com/post_ego_global**](https://x.com/post_ego_global)
 
 联系、建议与合作:
 
 - **Post-Ego AI** — [**@post_ego_bot**](https://t.me/post_ego_bot)
-- Email — [postegoglobal@gmail.com](mailto:postegoglobal@gmail.com)
+- **Email** — [**postegoglobal@gmail.com**](mailto:postegoglobal@gmail.com)
