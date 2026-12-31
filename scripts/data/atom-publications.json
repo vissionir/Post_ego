@@ -3,6 +3,28 @@
   "sourceCommit": "6a2936f68d132ba59989cc59939f5f898f4fcbbe",
   "atoms": [
     {
+      "title": "Иметь тело",
+      "paths": [
+        "content/Атомы/Иметь тело.md",
+        "content/en/Атомы/Having a Body.md",
+        "content/th/Atoms/Having a Body.md",
+        "content/zh/Atoms/Having a Body.md"
+      ],
+      "published": "2026-12-31T09:35:07+07:00",
+      "publicationOrder": 0
+    },
+    {
+      "title": "Иметь ум",
+      "paths": [
+        "content/Атомы/Иметь ум.md",
+        "content/en/Атомы/Having a Mind.md",
+        "content/th/Atoms/Having a Mind.md",
+        "content/zh/Atoms/Having a Mind.md"
+      ],
+      "published": "2026-12-31T09:35:07+07:00",
+      "publicationOrder": 1
+    },
+    {
       "title": "Спокойствие мира",
       "paths": [
         "content/Атомы/Спокойствие мира.md",
