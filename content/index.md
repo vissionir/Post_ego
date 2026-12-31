@@ -37,5 +37,5 @@ socialDescription: Корпус знаний о «Я» и его реально�
 
 Для связи, предложений и сотрудничества:
 
-- Telegram — [@post_ego_bot](https://t.me/post_ego_bot)
+- **Post-Ego AI** — [**@post_ego_bot**](https://t.me/post_ego_bot)
 - Email — [postegoglobal@gmail.com](mailto:postegoglobal@gmail.com)

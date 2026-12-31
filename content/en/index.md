@@ -37,5 +37,5 @@ A project that has [[en/Атомы/Cooperation|brought people together]] to [[en
 
 For enquiries, suggestions, and collaboration:
 
-- Telegram — [@post_ego_bot](https://t.me/post_ego_bot)
+- **Post-Ego AI** — [**@post_ego_bot**](https://t.me/post_ego_bot)
 - Email — [postegoglobal@gmail.com](mailto:postegoglobal@gmail.com)

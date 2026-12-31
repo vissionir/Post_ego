@@ -37,5 +37,5 @@ socialDescription: 关于“我”及其实际运作方式的知识库。
 
 联系、建议与合作:
 
-- Telegram — [@post_ego_bot](https://t.me/post_ego_bot)
+- **Post-Ego AI** — [**@post_ego_bot**](https://t.me/post_ego_bot)
 - Email — [postegoglobal@gmail.com](mailto:postegoglobal@gmail.com)

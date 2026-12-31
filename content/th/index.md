@@ -38,5 +38,5 @@ modified: 2026-05-21
 
 ติดต่อ เสนอแนะ หรือร่วมงานกับเรา:
 
-- Telegram — [@post_ego_bot](https://t.me/post_ego_bot)
+- **Post-Ego AI** — [**@post_ego_bot**](https://t.me/post_ego_bot)
 - Email — [postegoglobal@gmail.com](mailto:postegoglobal@gmail.com)
